@@ -1,4 +1,488 @@
-<script>
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Алёнкин луг — Семейная ферма в Истре | Натуральная козья молочная продукция и десерты</title>
+  <meta name="description" content="Семейное крестьянско-фермерское хозяйство «Алёнкин луг» (г.о. Истра, д. Загорье). Цельное козье молоко без специфического запаха, фирменная сгущёнка, домашние сыры и десерты с доставкой." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAFAFA',
+            meadow: {
+              DEFAULT: '#2E5A36',
+              dark: '#234629',
+              light: '#EBF2EC',
+            },
+            sand: '#F3ECE1',
+            studio: '#F5F5F7',
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(24, 39, 27, 0.08)',
+            card: '0 4px 20px -4px rgba(0, 0, 0, 0.04)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #1A221C;
+      font-family: 'Manrope', sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-meadow selection:text-white">
+
+  <!-- ФИКСИРОВАННАЯ ШАПКА -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
+      <!-- Логотип -->
+      <a href="#" class="flex items-center gap-3 group">
+        <img src="images/logo.png" alt="Алёнкин луг" class="w-10 h-10 rounded-xl object-contain">
+        <div>
+          <span class="block text-lg font-extrabold tracking-tight text-stone-900 leading-none">Алёнкин луг</span>
+          <span class="block text-[11px] font-medium text-stone-500 mt-0.5">Семейная ферма • Истра</span>
+        </div>
+      </a>
+
+      <!-- Навигация -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-stone-600">
+        <a href="#catalog" class="hover:text-meadow transition-colors">Каталог</a>
+        <a href="#about" class="hover:text-meadow transition-colors">О ферме</a>
+        <a href="#reviews" class="hover:text-meadow transition-colors">Отзывы</a>
+        <a href="#delivery" class="hover:text-meadow transition-colors">Доставка и оплата</a>
+      </nav>
+
+      <!-- Контакты и корзина -->
+      <div class="flex items-center gap-3 sm:gap-5">
+        <a href="tel:+79776424604" class="hidden lg:flex flex-col items-end text-right group">
+          <span class="text-sm font-bold text-stone-900 group-hover:text-meadow transition-colors">+7 (977) 642-46-04</span>
+          <span class="text-[11px] text-stone-500">Ежедневно до 18:00</span>
+        </a>
+
+        <button type="button" onclick="openCart()" class="relative flex items-center gap-2.5 bg-meadow hover:bg-meadow-dark text-white px-4 py-2.5 rounded-2xl text-sm font-semibold transition-all shadow-sm active:scale-[0.98] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span class="hidden sm:inline">Корзина</span>
+          <span id="header-cart-badge" class="bg-white text-meadow text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+          <span id="header-cart-total" class="hidden md:inline text-xs font-bold text-emerald-100 border-l border-white/20 pl-2.5">0 ₽</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO-БЛОК -->
+  <section class="relative overflow-hidden pt-8 pb-14 sm:pt-12 sm:pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl border border-stone-200/70 shadow-soft p-6 sm:p-10 lg:p-14 grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Рейтинг Яндекс Карт -->
+         <a href="https://yandex.com/maps/-/CXs-AC4x" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-stone-200/70 text-xs 		font-medium text-stone-700 hover:opacity-80 transition-opacity cursor-pointer">
+ 		<span class="text-amber-500">★</span>
+ 			 <span class="font-bold text-stone-900">4.7</span>
+ 			 <span>на Яндекс Картах</span>
+  		<span>•</span>
+ 			 <span>г.о. Истра, д. Загорье</span>
+		</a>
+          <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-stone-900 leading-[1.15] tracking-tight">
+            Натуральная молочная продукция из Истры без специфического запаха и авторские десерты с доставкой
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-2xl">
+            Разводим племенных зааненских коз, варим густую домашнюю сгущёнку, ремесленные сыры и готовим нежные десерты без консервантов и растительных жиров.
+          </p>
+
+          <!-- Триггеры качества -->
+          <div class="grid sm:grid-cols-3 gap-3 pt-1">
+            <div class="flex items-center gap-2.5 bg-cream border border-stone-200/70 rounded-2xl p-3">
+              <div class="w-8 h-8 rounded-xl bg-meadow-light text-meadow flex items-center justify-center shrink-0 font-bold text-sm">✓</div>
+              <span class="text-xs font-semibold text-stone-800 leading-snug">Племенные зааненские козы</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-cream border border-stone-200/70 rounded-2xl p-3">
+              <div class="w-8 h-8 rounded-xl bg-meadow-light text-meadow flex items-center justify-center shrink-0 font-bold text-sm">✓</div>
+              <span class="text-xs font-semibold text-stone-800 leading-snug">100% натуральный состав</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-cream border border-stone-200/70 rounded-2xl p-3">
+              <div class="w-8 h-8 rounded-xl bg-meadow-light text-meadow flex items-center justify-center shrink-0 font-bold text-sm">✓</div>
+              <span class="text-xs font-semibold text-stone-800 leading-snug">Свежая утренняя фасовка</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#catalog" class="inline-flex items-center justify-center gap-2 bg-meadow hover:bg-meadow-dark text-white font-bold text-sm sm:text-base px-7 py-4 rounded-2xl transition-all shadow-sm">
+              Перейти в каталог
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+            <a href="#delivery" class="inline-flex items-center justify-center bg-sand hover:bg-stone-200/70 text-stone-900 font-bold text-sm sm:text-base px-6 py-4 rounded-2xl transition-colors">
+              Условия доставки
+            </a>
+          </div>
+        </div>
+
+        <!-- Правая карточка с витриной преимуществ -->
+        <div class="lg:col-span-5">
+          <div class="bg-studio rounded-3xl p-6 sm:p-8 border border-stone-200/60 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-meadow bg-meadow-light px-3 py-1 rounded-full">Свежий удой • Истра</span>
+              <span class="text-xs font-semibold text-stone-500">Бесплатная доставка от 3 000 ₽</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3.5">
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">0%</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">Козьего запаха</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Особенности породы и чистота содержания</div>
+              </div>
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">24 ч</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">От дойки до стола</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Фасуем строго под ваш заказ</div>
+              </div>
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">9</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">Фермерских хитов</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Молоко, сгущёнка, творог, сыры и десерты</div>
+              </div>
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">LUG10</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">Скидка 10%</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Промокод на первый заказ в корзине</div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 border border-stone-200/60 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-bold text-stone-900">Самовывоз с фермы</div>
+                <div class="text-xs text-stone-500 mt-0.5">МО, г.о. Истра, рядом с д. Загорье</div>
+              </div>
+              <span class="text-xs font-bold text-meadow bg-meadow-light px-3 py-1.5 rounded-xl shrink-0">0 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАТАЛОГ ТОВАРОВ -->
+  <section id="catalog" class="py-10 sm:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-meadow">Свежая продукция</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1">Каталог фермы «Алёнкин луг»</h2>
+          <p class="text-sm text-stone-500 mt-1">Нажмите на фото или название товара, чтобы посмотреть подробный состав, условия хранения и КБЖУ</p>
+        </div>
+
+        <!-- Вкладки категорий -->
+        <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button type="button" data-category="all" class="filter-btn active px-4 py-2.5 rounded-2xl text-sm font-bold bg-meadow text-white transition-all whitespace-nowrap cursor-pointer">
+            Все товары
+          </button>
+          <button type="button" data-category="dairy" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-meadow transition-all whitespace-nowrap cursor-pointer">
+            Молочная продукция
+          </button>
+          <button type="button" data-category="cheese" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-meadow transition-all whitespace-nowrap cursor-pointer">
+            Сыры
+          </button>
+          <button type="button" data-category="desserts" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-meadow transition-all whitespace-nowrap cursor-pointer">
+            Десерты
+          </button>
+        </div>
+      </div>
+
+      <!-- Сетка карточек -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- БЛОК «О ФЕРМЕ» И ОТЗЫВЫ -->
+  <section id="about" class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <!-- О ферме -->
+      <div class="bg-white rounded-3xl border border-stone-200/70 shadow-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-meadow bg-meadow-light px-3 py-1 rounded-full">О семейном хозяйстве</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900">Семейная ферма рядом с деревней Загорье в Истринском округе</h2>
+          <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+            «Алёнкин луг» — это небольшое крестьянско-фермерское хозяйство в экологически чистом районе Московской области. Мы специализируемся на племенных зааненских козах, чьё молоко ценится за мягкий сливочный вкус без характерного запаха.
+          </p>
+          <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+            Каждую партию молока, творога и сыра мы делаем вручную небольшими объёмами, а для любителей сладкого готовим фирменную козью сгущёнку, нежные моти и муссовые пирожные исключительно на натуральных ингредиентах.
+          </p>
+        </div>
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Чистый рацион</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Луговое разнотравье, отборное сено и зерновые смеси без гормонов роста и антибиотиков.</p>
+          </div>
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Бережная пастеризация</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Сохраняем природные витамины, кальций и легкоусвояемый белок козьего молока.</p>
+          </div>
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Честный состав</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Никакого сухого молока, заменителей молочного жира, крахмала и консервантов.</p>
+          </div>
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Открыты для гостей</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Заказ можно забрать лично на ферме в г.о. Истра ежедневно до 18:00.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Отзывы -->
+      <div id="reviews">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-meadow">Мнение покупателей</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1">Отзывы о нашей продукции</h2>
+          </div>
+          <div class="inline-flex items-center gap-2 bg-white border border-stone-200 px-4 py-2 rounded-2xl text-sm font-bold text-stone-800">
+            <span class="text-amber-500">★★★★★</span>
+            <span>Рейтинг 4.7 на Яндекс Картах</span>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-500 text-sm">★★★★★</span>
+                <span class="text-xs text-stone-400">Яндекс Карты</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                «Раньше с осторожностью относилась к козьему молоку, но здесь оно действительно без всякого запаха — нежное, чуть сладковатое! Дети пьют с удовольствием, а фирменная сгущёнка просто выше всяких похвал.»
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-sm font-bold text-stone-900">Елена М.</span>
+              <span class="text-xs text-stone-500">г. Истра</span>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-500 text-sm">★★★★★</span>
+                <span class="text-xs text-stone-400">Яндекс Карты</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                «Заказываем сыр „Семендяйка“, Адыгейский и косичку уже не первый раз. Чувствуется, что продукт свежий и натуральный, без лишней соли. Привозят всё аккуратно упакованным, точно ко времени.»
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-sm font-bold text-stone-900">Дмитрий К.</span>
+              <span class="text-xs text-stone-500">Красногорск</span>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-500 text-sm">★★★★★</span>
+                <span class="text-xs text-stone-400">Яндекс Карты</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                «Очень уютная семейная ферма! Брали деревенский творог и на пробу муссовые пирожные с моти — десерты лёгкие, не приторные, с натуральным вкусом. Теперь мы ваши постоянные покупатели.»
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-sm font-bold text-stone-900">Анна С.</span>
+              <span class="text-xs text-stone-500">Москва</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК ДОСТАВКИ, ХРАНЕНИЯ И ОПЛАТЫ -->
+  <section id="delivery" class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-meadow">Сервис и свежесть</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1">Доставка, хранение и оплата</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-meadow-light text-meadow flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-stone-900">Доставка по Истре, МО и Москве</h3>
+          <ul class="text-sm text-stone-600 space-y-2 leading-relaxed">
+            <li>• <strong>Бесплатно</strong> при заказе от <strong>3 000 ₽</strong>.</li>
+            <li>• При заказе до 3 000 ₽: по г.о. Истра — <strong>250 ₽</strong>, Москва и МО — <strong>450 ₽</strong>.</li>
+            <li>• Доставляем в термосумках с соблюдением температурного режима +2…+6 °C.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-sand text-stone-800 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-stone-900">Самовывоз с фермы</h3>
+          <ul class="text-sm text-stone-600 space-y-2 leading-relaxed">
+            <li>• <strong>Бесплатно</strong> при любой сумме заказа.</li>
+            <li>• Адрес: Московская область, г.о. Истра, рядом с д. Загорье.</li>
+            <li>• Выдача заказов ежедневно до <strong>18:00</strong> по предварительному оформлению.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-meadow-light text-meadow flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-stone-900">Удобная оплата</h3>
+          <ul class="text-sm text-stone-600 space-y-2 leading-relaxed">
+            <li>• Банковской картой онлайн на сайте.</li>
+            <li>• По СБП (QR-коду) без комиссии.</li>
+            <li>• Наличными или переводом при получении заказа.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="bg-white border-t border-stone-200/80 pt-12 pb-10 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-stone-100">
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <img src="images/logo.png" alt="Алёнкин луг" class="w-9 h-9 rounded-xl object-contain">
+            <span class="text-lg font-extrabold text-stone-900">Алёнкин луг</span>
+          </div>
+          <p class="text-xs text-stone-500 leading-relaxed">
+            Семейное крестьянско-фермерское хозяйство. Племенные зааненские козы, натуральная молочная продукция и ремесленные сыры.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-stone-900 mb-3">Навигация</h4>
+          <ul class="space-y-2 text-sm text-stone-600">
+            <li><a href="#catalog" class="hover:text-meadow transition-colors">Каталог продукции</a></li>
+            <li><a href="#about" class="hover:text-meadow transition-colors">О нашей ферме</a></li>
+            <li><a href="#reviews" class="hover:text-meadow transition-colors">Отзывы покупателей</a></li>
+            <li><a href="#delivery" class="hover:text-meadow transition-colors">Доставка и оплата</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-stone-900 mb-3">Контакты</h4>
+          <ul class="space-y-2 text-sm text-stone-600">
+            <li><a href="tel:+79776424604" class="font-bold text-stone-900 hover:text-meadow transition-colors">+7 (977) 642-46-04</a></li>
+            <li>Режим работы: ежедневно до 18:00</li>
+            <li>Московская область, г.о. Истра, рядом с д. Загорье</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-stone-900 mb-3">Информация</h4>
+          <p class="text-xs text-stone-500 leading-relaxed">
+            КФХ «Алёнкин луг». Вся продукция проходит ветеринарный контроль и фасуется в день доставки.
+          </p>
+          <div class="mt-3 inline-flex items-center gap-1.5 bg-sand px-3 py-1.5 rounded-xl text-xs font-bold text-stone-800">
+            <span class="text-amber-500">★</span> 4.7 на Яндекс Картах
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+        <span>© 2026 Семейная ферма «Алёнкин луг». Все права защищены.</span>
+        <span>Промокод на первый заказ: <strong class="text-stone-600">LUG10</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО ТОВАРА (КБЖУ И ПОДРОБНОСТИ) -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/50 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone-200 animate-fade-in">
+      <div class="sticky top-0 bg-white/95 backdrop-blur-xs px-6 py-4 border-b border-stone-100 flex items-center justify-between z-10">
+        <span id="modal-category-badge" class="text-xs font-bold text-meadow bg-meadow-light px-3 py-1 rounded-full">Категория</span>
+        <button type="button" onclick="closeProductModal()" class="w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 flex items-center justify-center text-stone-600 transition-colors cursor-pointer" aria-label="Закрыть">
+          ✕
+        </button>
+      </div>
+
+      <div id="product-modal-body" class="p-6 sm:p-8"></div>
+    </div>
+  </div>
+
+  <!-- ВЫДВИЖНАЯ КОРЗИНА И ОФОРМЛЕНИЕ ЗАКАЗА (DRAWER) -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="closeCart()" class="absolute inset-0 bg-stone-900/50 backdrop-blur-xs transition-opacity"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-lg bg-white shadow-2xl flex flex-col animate-fade-in">
+      <!-- Заголовок корзины -->
+      <div class="px-6 py-4 border-b border-stone-200/80 flex items-center justify-between bg-cream">
+        <div>
+          <h3 id="drawer-title" class="text-lg font-extrabold text-stone-900">Ваша корзина</h3>
+          <p id="drawer-subtitle" class="text-xs text-stone-500">Ферма «Алёнкин луг»</p>
+        </div>
+        <button type="button" onclick="closeCart()" class="w-9 h-9 rounded-full bg-white border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-600 transition-colors cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Контент корзины (меняется по этапам) -->
+      <div id="drawer-content" class="flex-1 overflow-y-auto p-6"></div>
+
+      <!-- Подвал корзины -->
+      <div id="drawer-footer" class="p-6 border-t border-stone-200/80 bg-cream"></div>
+    </div>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО ПЛАТЁЖНОГО ШЛЮЗА -->
+  <div id="payment-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-stone-200 animate-fade-in">
+      <div class="px-6 py-4 bg-stone-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+          <span class="text-sm font-bold">Защищённая оплата заказа</span>
+        </div>
+        <button type="button" onclick="closePaymentModal()" class="text-stone-400 hover:text-white text-sm cursor-pointer">✕</button>
+      </div>
+      <div id="payment-modal-body" class="p-6"></div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT ЛОГИКА МАГАЗИНА -->
+ <script>
     // =========================================================================
     // 1. НАСТРОЙКА ОТПРАВКИ ЗАКАЗОВ В GOOGLE ТАБЛИЦУ
     // =========================================================================
