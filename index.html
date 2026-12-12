@@ -481,15 +481,14 @@
     </div>
   </div>
 
-  <!-- JAVASCRIPT ЛОГИКА МАГАЗИНА -->
- <script>
+	<script>
     // =========================================================================
     // 1. НАСТРОЙКА ОТПРАВКИ ЗАКАЗОВ В GOOGLE ТАБЛИЦУ
     // =========================================================================
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzJ5s8Slcmgq6ct4yuv_hp_NYWU-F5wXq2o2j5i1ko1Dw21Dg36yPDqC5opRCg-Xp_Mmg/exec";
 
     // =========================================================================
-    // 2. КАТАЛОГ ТОВАРОВ (9 ПОЗИЦИЙ С КБЖУ, ВАРИАНТАМИ ВКУСА/ОБЪЁМА И ФОТО)
+    // 2. КАТАЛОГ ТОВАРОВ (15 ПОЗИЦИЙ С КБЖУ, ВАРИАНТАМИ И ФОТО)
     // =========================================================================
     const PRODUCTS = [
       {
@@ -561,14 +560,14 @@
           <path d="M38 108h124l-12 42a14 14 0 01-13.5 10h-73A14 14 0 0150 150l-12-42z" fill="#2E5A36"/>
         </svg>`
       },
-		{
+      {
         id: 'choco-butter',
         category: 'dairy',
         categoryLabel: 'Молочная продукция',
         name: 'Шоколадное масло',
         weight: '200 г',
         weightGrams: 200,
-        price: 540,
+        price: 500,
         image: 'images/choco-butter.jpg',
         shortDesc: 'Нежное сливочное масло из козьих сливок с натуральным какао.',
         fullDesc: 'Взбитое фермерское сливочное масло из свежих сливок цельного козьего молока с добавлением натурального какао и сахара. Обладает бархатистой текстурой, легко намазывается и имеет насыщенный шоколадно-сливочный вкус без растительных жиров и ароматизаторов.',
@@ -585,7 +584,7 @@
           <rect x="82" y="84" width="32" height="14" rx="4" transform="rotate(-12 82 84)" fill="#2E5A36"/>
         </svg>`
       },
-		{
+      {
         id: 'butter',
         category: 'dairy',
         categoryLabel: 'Молочная продукция',
@@ -675,7 +674,7 @@
           <rect x="116" y="76" width="38" height="48" rx="19" transform="rotate(-15 116 76)" fill="#F8E7B9" stroke="#DFC37E" stroke-width="3"/>
         </svg>`
       },
-	{
+      {
         id: 'labneh',
         category: 'cheese',
         categoryLabel: 'Сыры',
@@ -702,7 +701,7 @@
           <circle cx="119" cy="85" r="2" fill="#2E5A36"/>
           <circle cx="89" cy="115" r="2" fill="#2E5A36"/>
           <circle cx="112" cy="125" r="2" fill="#C85A32"/>
-          <circle cx="102" cy="141" r="2" fill="#2E5A32"/>
+          <circle cx="102" cy="141" r="2" fill="#2E5A36"/>
         </svg>`
       },
       {
@@ -727,31 +726,6 @@
           <path d="M100 48c4-6 10-7 14-4" stroke="#2E5A36" stroke-width="3" stroke-linecap="round"/>
         </svg>`
       },
-		{
-        id: 'cheese-candies',
-        category: 'desserts',
-        categoryLabel: 'Десерты',
-        name: 'Сырные конфеты',
-        weight: '1 шт.',
-        weightGrams: 30,
-        price: 200,
-        image: 'images/cheese-candies.jpg',
-        shortDesc: 'Изысканные конфеты ручной работы из фермерского козьего сыра в натуральном шоколаде.',
-        fullDesc: 'Ремесленный десерт ручной работы из нежного козьего сыра и фермерских сливок в оболочке из натурального бельгийского шоколада. Необычное сочетание лёгкой сырной солоноватости и бархатистой сладости шоколада — идеальное дополнение к кофе или бокалу вина.',
-        composition: 'Сыр из козьего молока, сливки пастеризованные, шоколад натуральный (какао тёртое, масло какао, сахар), орехи или специи.',
-        shelfLife: '14 суток',
-        storage: 'Хранить при температуре от +2 °C до +6 °C',
-        kbju: { kcal: 410, protein: 11.0, fat: 28.0, carbs: 29.0 },
-        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-          <ellipse cx="100" cy="150" rx="58" ry="14" fill="#E5E7EB"/>
-          <path d="M58 144c4-28 20-52 42-52s38 24 42 52H58z" fill="#5C3A21" stroke="#3E2514" stroke-width="2.5" stroke-linejoin="round"/>
-          <path d="M74 114c10-6 18 4 28-2s16-8 24-2" stroke="#FDE68A" stroke-width="3" stroke-linecap="round"/>
-          <path d="M68 128c12-6 22 4 34-2s18-6 28 0" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round"/>
-          <circle cx="100" cy="87" r="7" fill="#D97706"/>
-          <path d="M100 80c4-6 12-6 14-2-4 4-10 4-14 2z" fill="#2E5A36"/>
-        </svg>`
-      },
-		
       {
         id: 'moti',
         category: 'desserts',
@@ -773,192 +747,6 @@
           <circle cx="88" cy="106" r="5" fill="#2E5A36" opacity="0.25"/>
           <circle cx="112" cy="112" r="4" fill="#2E5A36" opacity="0.25"/>
         </svg>`
-      },
-		{
-        id: 'curd-dessert',
-        category: 'desserts',
-        categoryLabel: 'Десерты',
-        name: 'Творожный десерт',
-        weight: '250 г',
-        weightGrams: 250,
-        price: 380,
-        image: 'images/curd-dessert-creamy.jpg',
-        shortDesc: 'Воздушный фермерский десерт из нежного козьего творога, свежих сливок и молока.',
-        fullDesc: 'Нежный взбитый творожный десерт из натурального козьего творога, фермерских сливок и цельного молока. Обладает лёгкой кремовой текстурой без специфического запаха и представлен в четырёх вкусах на выбор: классическом сливочном, шоколадном, вишнёвом и клубничном.',
-        composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная добавка в зависимости от вкуса (ваниль, какао, вишня или клубника).',
-        shelfLife: '7 суток',
-        storage: 'Хранить при температуре от +2 °C до +6 °C',
-        kbju: { kcal: 215, protein: 7.5, fat: 14.0, carbs: 14.5 },
-        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-          <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
-          <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FFFDF7" stroke="#D6CFC2" stroke-width="2.5" stroke-linejoin="round"/>
-          <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#FEF9EC" stroke="#D6CFC2" stroke-width="2.5"/>
-          <circle cx="94" cy="52" r="4" fill="#D97706"/>
-          <path d="M98 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
-        </svg>`,
-        variants: [
-          {
-            id: 'creamy',
-            label: 'Сливочный',
-            name: 'Сливочный',
-            weight: '250 г',
-            weightGrams: 250,
-            price: 380,
-            image: 'images/curd-dessert-creamy.jpg',
-            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная ваниль.',
-            kbju: { kcal: 215, protein: 7.5, fat: 14.0, carbs: 14.5 },
-            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
-              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FFFDF7" stroke="#D6CFC2" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#FEF9EC" stroke="#D6CFC2" stroke-width="2.5"/>
-              <circle cx="94" cy="52" r="4" fill="#D97706"/>
-              <path d="M98 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
-            </svg>`
-          },
-          {
-            id: 'chocolate',
-            label: 'Шоколадный',
-            name: 'Шоколадный',
-            weight: '250 г',
-            weightGrams: 250,
-            price: 380,
-            image: 'images/curd-dessert-chocolate.jpg',
-            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральное какао.',
-            kbju: { kcal: 230, protein: 8.0, fat: 14.5, carbs: 16.5 },
-            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
-              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#6B442A" stroke="#4E301C" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#7C5134" stroke="#4E301C" stroke-width="2.5"/>
-              <rect x="88" y="45" width="14" height="10" rx="2" transform="rotate(-15 88 45)" fill="#3E2514"/>
-              <path d="M101 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
-            </svg>`
-          },
-          {
-            id: 'cherry',
-            label: 'Вишнёвый',
-            name: 'Вишнёвый',
-            weight: '250 г',
-            weightGrams: 250,
-            price: 380,
-            image: 'images/curd-dessert-cherry.jpg',
-            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная вишня.',
-            kbju: { kcal: 205, protein: 7.0, fat: 12.5, carbs: 16.0 },
-            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
-              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#F9D5DC" stroke="#D8A7B1" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#9F1239"/>
-              <circle cx="95" cy="51" r="7" fill="#881337"/>
-              <path d="M100 47c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
-            </svg>`
-          },
-          {
-            id: 'strawberry',
-            label: 'Клубничный',
-            name: 'Клубничный',
-            weight: '250 г',
-            weightGrams: 250,
-            price: 380,
-            image: 'images/curd-dessert-strawberry.jpg',
-            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная клубника.',
-            kbju: { kcal: 205, protein: 7.0, fat: 12.5, carbs: 16.0 },
-            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
-              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FDE2E4" stroke="#E2B4B9" stroke-width="2.5" stroke-linejoin="round"/>
-              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#E11D48"/>
-              <path d="M95 44c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
-              <path d="M101 47c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
-            </svg>`
-          }
-        ]
-      },
-		{
-        id: 'curd-galette',
-        category: 'semi-finished',
-        categoryLabel: 'Полуфабрикаты',
-        name: 'Галета творожная (полуфабрикат)',
-        weight: '1 шт.',
-        weightGrams: 600,
-        price: 1500,
-        image: 'images/galette-tomato-mozzarella.jpg',
-        shortDesc: 'Домашняя открытая галета на рассыпчатом творожном тесте — остаётся только запечь в духовке.',
-        fullDesc: 'Ремесленный полуфабрикат ручной лепки на нежном тесте из фермерского козьего творога и сливочного масла. Галета полностью сформирована и заморожена: достаточно переложить её на противень и запечь в духовке 25–30 минут при 180 °C до румяной корочки. Три начинки на выбор: томат-моцарелла, клубника или груша-сыр.',
-        composition: 'Творог из козьего молока, масло сливочное из козьего молока, мука пшеничная высшего сорта, яйцо куриное, соль, начинка в зависимости от вкуса.',
-        shelfLife: '30 суток',
-        storage: 'Хранить в морозильной камере при температуре -18 °C (выпекать без разморозки 25–30 мин при 180 °C)',
-        kbju: { kcal: 235, protein: 9.5, fat: 12.0, carbs: 22.0 },
-        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-          <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
-          <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
-          <circle cx="100" cy="102" r="42" fill="#FFFBEB"/>
-          <circle cx="86" cy="90" r="11" fill="#DC2626"/>
-          <circle cx="114" cy="92" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
-          <circle cx="112" cy="115" r="11" fill="#DC2626"/>
-          <circle cx="88" cy="114" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
-          <path d="M97 100c4-6 11-6 13-2-4 4-9 4-13 2z" fill="#2E5A36"/>
-        </svg>`,
-        variants: [
-          {
-            id: 'tomato-mozzarella',
-            label: 'Томат-моцарелла',
-            name: 'Томат-моцарелла',
-            weight: '1 шт.',
-            weightGrams: 600,
-            price: 1500,
-            image: 'images/galette-tomato-mozzarella.jpg',
-            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, сыр моцарелла из козьего молока, томаты свежие, базилик, прованские травы, соль.',
-            kbju: { kcal: 235, protein: 9.5, fat: 12.0, carbs: 22.0 },
-            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
-              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
-              <circle cx="100" cy="102" r="42" fill="#FFFBEB"/>
-              <circle cx="86" cy="90" r="11" fill="#DC2626"/>
-              <circle cx="114" cy="92" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
-              <circle cx="112" cy="115" r="11" fill="#DC2626"/>
-              <circle cx="88" cy="114" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
-              <path d="M97 100c4-6 11-6 13-2-4 4-9 4-13 2z" fill="#2E5A36"/>
-            </svg>`
-          },
-          {
-            id: 'strawberry',
-            label: 'Клубника',
-            name: 'Клубника',
-            weight: '1 шт.',
-            weightGrams: 600,
-            price: 1500,
-            image: 'images/galette-strawberry.jpg',
-            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, клубника, сахар, кукурузный крахмал, ваниль, соль.',
-            kbju: { kcal: 245, protein: 7.0, fat: 10.5, carbs: 30.5 },
-            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
-              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
-              <circle cx="100" cy="102" r="42" fill="#FFE4E6"/>
-              <path d="M88 82c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#E11D48"/>
-              <path d="M113 85c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
-              <path d="M92 106c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
-              <path d="M114 108c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#E11D48"/>
-            </svg>`
-          },
-          {
-            id: 'pear-cheese',
-            label: 'Груша-сыр',
-            name: 'Груша-сыр',
-            weight: '1 шт.',
-            weightGrams: 600,
-            price: 1500,
-            image: 'images/galette-pear-cheese.jpg',
-            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, груша свежая, сыр из козьего молока, грецкий орех, мёд, соль.',
-            kbju: { kcal: 260, protein: 8.8, fat: 13.0, carbs: 27.0 },
-            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
-              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
-              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
-              <circle cx="100" cy="102" r="42" fill="#FEF9C3"/>
-              <path d="M78 96c6-12 18-14 24-6-6 8-16 10-24 6z" fill="#D9F99D" stroke="#84CC16" stroke-width="2"/>
-              <path d="M102 112c6-12 18-14 24-6-6 8-16 10-24 6z" fill="#D9F99D" stroke="#84CC16" stroke-width="2"/>
-              <rect x="104" y="83" width="14" height="12" rx="3" fill="#FDE047" stroke="#EAB308" stroke-width="1.5"/>
-              <rect x="82" y="106" width="14" height="12" rx="3" fill="#FDE047" stroke="#EAB308" stroke-width="1.5"/>
-            </svg>`
-          }
-        ]
       },
       {
         id: 'icecream',
@@ -1047,6 +835,184 @@
             }
           }
         }
+      },
+      {
+        id: 'cheese-candies',
+        category: 'desserts',
+        categoryLabel: 'Десерты',
+        name: 'Сырные конфеты',
+        weight: '1 шт.',
+        weightGrams: 30,
+        price: 200,
+        image: 'images/cheese-candies.jpg',
+        shortDesc: 'Изысканные конфеты ручной работы из фермерского козьего сыра в натуральном шоколаде.',
+        fullDesc: 'Ремесленный десерт ручной работы из нежного козьего сыра и фермерских сливок в оболочке из натурального бельгийского шоколада. Необычное сочетание лёгкой сырной солоноватости и бархатистой сладости шоколада — идеальное дополнение к кофе или бокалу вина.',
+        composition: 'Сыр из козьего молока, сливки пастеризованные, шоколад натуральный (какао тёртое, масло какао, сахар), орехи или специи.',
+        shelfLife: '14 суток',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        kbju: { kcal: 410, protein: 11.0, fat: 28.0, carbs: 29.0 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <ellipse cx="100" cy="150" rx="58" ry="14" fill="#E5E7EB"/>
+          <path d="M58 144c4-28 20-52 42-52s38 24 42 52H58z" fill="#5C3A21" stroke="#3E2514" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M74 114c10-6 18 4 28-2s16-8 24-2" stroke="#FDE68A" stroke-width="3" stroke-linecap="round"/>
+          <path d="M68 128c12-6 22 4 34-2s18-6 28 0" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="100" cy="87" r="7" fill="#D97706"/>
+          <path d="M100 80c4-6 12-6 14-2-4 4-10 4-14 2z" fill="#2E5A36"/>
+        </svg>`
+      },
+      {
+        id: 'curd-dessert',
+        category: 'desserts',
+        categoryLabel: 'Десерты',
+        name: 'Творожный десерт',
+        weight: '250 г',
+        weightGrams: 250,
+        price: 380,
+        shelfLife: '7 суток',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        defaultOption: 'creamy',
+        options: {
+          creamy: {
+            buttonLabel: 'Сливочный',
+            name: 'Творожный десерт (сливочный)',
+            displayTitle: 'Творожный десерт',
+            shortDesc: 'Воздушный фермерский десерт из нежного козьего творога, свежих сливок и молока.',
+            fullDesc: 'Нежный взбитый творожный десерт из натурального козьего творога, фермерских сливок и цельного молока с добавлением натуральной ванили. Обладает лёгкой кремовой текстурой без специфического запаха.',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная ваниль.',
+            image: 'images/curd-dessert-creamy.jpg',
+            kbju: { kcal: 215, protein: 7.5, fat: 14.0, carbs: 14.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FFFDF7" stroke="#D6CFC2" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#FEF9EC" stroke="#D6CFC2" stroke-width="2.5"/>
+              <circle cx="94" cy="52" r="4" fill="#D97706"/>
+              <path d="M98 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          chocolate: {
+            buttonLabel: 'Шоколадный',
+            name: 'Творожный десерт (шоколадный)',
+            displayTitle: 'Творожный десерт',
+            shortDesc: 'Воздушный творожно-сливочный десерт на козьем молоке с натуральным какао.',
+            fullDesc: 'Нежный взбитый творожный десерт из натурального козьего творога, фермерских сливок и цельного молока с добавлением натурального какао. Насыщенный шоколадный вкус и лёгкая кремовая текстура.',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральное какао.',
+            image: 'images/curd-dessert-chocolate.jpg',
+            kbju: { kcal: 230, protein: 8.0, fat: 14.5, carbs: 16.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#6B442A" stroke="#4E301C" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#7C5134" stroke="#4E301C" stroke-width="2.5"/>
+              <rect x="88" y="45" width="14" height="10" rx="2" transform="rotate(-15 88 45)" fill="#3E2514"/>
+              <path d="M101 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          cherry: {
+            buttonLabel: 'Вишнёвый',
+            name: 'Творожный десерт (вишнёвый)',
+            displayTitle: 'Творожный десерт',
+            shortDesc: 'Нежный творожно-сливочный десерт на козьем молоке с натуральной вишней.',
+            fullDesc: 'Воздушный десерт из фермерского козьего творога, свежих сливок и цельного молока с добавлением спелой вишни. Лёгкая ягодная кислинка гармонично дополняет сливочную основу.',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная вишня.',
+            image: 'images/curd-dessert-cherry.jpg',
+            kbju: { kcal: 205, protein: 7.0, fat: 12.5, carbs: 16.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#F9D5DC" stroke="#D8A7B1" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#9F1239"/>
+              <circle cx="95" cy="51" r="7" fill="#881337"/>
+              <path d="M100 47c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          strawberry: {
+            buttonLabel: 'Клубничный',
+            name: 'Творожный десерт (клубничный)',
+            displayTitle: 'Творожный десерт',
+            shortDesc: 'Нежный творожно-сливочный десерт на козьем молоке с ароматной клубникой.',
+            fullDesc: 'Воздушный десерт из фермерского козьего творога, свежих сливок и цельного молока с добавлением ароматной клубники. Нежный летний вкус без искусственных ароматизаторов.',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная клубника.',
+            image: 'images/curd-dessert-strawberry.jpg',
+            kbju: { kcal: 205, protein: 7.0, fat: 12.5, carbs: 16.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FDE2E4" stroke="#E2B4B9" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#E11D48"/>
+              <path d="M95 44c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
+              <path d="M101 47c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          }
+        }
+      },
+      {
+        id: 'curd-galette',
+        category: 'semi-finished',
+        categoryLabel: 'Полуфабрикаты',
+        name: 'Галета творожная (полуфабрикат)',
+        weight: '1 шт.',
+        weightGrams: 600,
+        price: 1500,
+        shelfLife: '30 суток',
+        storage: 'Хранить в морозильной камере при температуре −18 °C (выпекать без разморозки 25–30 мин при 180 °C)',
+        defaultOption: 'tomato-mozzarella',
+        options: {
+          'tomato-mozzarella': {
+            buttonLabel: 'Томат-моцарелла',
+            name: 'Галета творожная (томат-моцарелла)',
+            displayTitle: 'Галета творожная (полуфабрикат)',
+            shortDesc: 'Домашняя открытая галета на рассыпчатом творожном тесте — остаётся только запечь в духовке.',
+            fullDesc: 'Ремесленный полуфабрикат ручной лепки на нежном тесте из фермерского козьего творога и сливочного масла с сочными томатами и нежной моцареллой. Выпекается 25–30 минут при 180 °C до румяной корочки.',
+            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, сыр моцарелла из козьего молока, томаты свежие, базилик, прованские травы, соль.',
+            image: 'images/galette-tomato-mozzarella.jpg',
+            kbju: { kcal: 235, protein: 9.5, fat: 12.0, carbs: 22.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
+              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
+              <circle cx="100" cy="102" r="42" fill="#FFFBEB"/>
+              <circle cx="86" cy="90" r="11" fill="#DC2626"/>
+              <circle cx="114" cy="92" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+              <circle cx="112" cy="115" r="11" fill="#DC2626"/>
+              <circle cx="88" cy="114" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+              <path d="M97 100c4-6 11-6 13-2-4 4-9 4-13 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          strawberry: {
+            buttonLabel: 'Клубника',
+            name: 'Галета творожная (клубника)',
+            displayTitle: 'Галета творожная (полуфабрикат)',
+            shortDesc: 'Домашняя открытая галета на творожном тесте со сладкой клубничной начинкой.',
+            fullDesc: 'Ремесленный полуфабрикат ручной лепки на рассыпчатом тесте из фермерского козьего творога и сливочного масла со спелой клубникой. Достаточно запечь в духовке 25–30 минут при 180 °C.',
+            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, клубника, сахар, кукурузный крахмал, ваниль, соль.',
+            image: 'images/galette-strawberry.jpg',
+            kbju: { kcal: 245, protein: 7.0, fat: 10.5, carbs: 30.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
+              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
+              <circle cx="100" cy="102" r="42" fill="#FFE4E6"/>
+              <path d="M88 82c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#E11D48"/>
+              <path d="M113 85c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
+              <path d="M92 106c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
+              <path d="M114 108c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#E11D48"/>
+            </svg>`
+          },
+          'pear-cheese': {
+            buttonLabel: 'Груша-сыр',
+            name: 'Галета творожная (груша-сыр)',
+            displayTitle: 'Галета творожная (полуфабрикат)',
+            shortDesc: 'Домашняя открытая галета на творожном тесте с сочной грушей и фермерским сыром.',
+            fullDesc: 'Ремесленный полуфабрикат ручной лепки на рассыпчатом тесте из фермерского козьего творога и сливочного масла со спелой грушей, козьим сыром и грецким орехом. Выпекается 25–30 минут при 180 °C.',
+            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, груша свежая, сыр из козьего молока, грецкий орех, мёд, соль.',
+            image: 'images/galette-pear-cheese.jpg',
+            kbju: { kcal: 260, protein: 8.8, fat: 13.0, carbs: 27.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
+              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
+              <circle cx="100" cy="102" r="42" fill="#FEF9C3"/>
+              <path d="M78 96c6-12 18-14 24-6-6 8-16 10-24 6z" fill="#D9F99D" stroke="#84CC16" stroke-width="2"/>
+              <path d="M102 112c6-12 18-14 24-6-6 8-16 10-24 6z" fill="#D9F99D" stroke="#84CC16" stroke-width="2"/>
+              <rect x="104" y="83" width="14" height="12" rx="3" fill="#FDE047" stroke="#EAB308" stroke-width="1.5"/>
+              <rect x="82" y="106" width="14" height="12" rx="3" fill="#FDE047" stroke="#EAB308" stroke-width="1.5"/>
+            </svg>`
+          }
+        }
       }
     ];
 
@@ -1063,7 +1029,9 @@
       cart: loadCart(),
       activeCategory: 'all',
       selectedVariants: {
-        icecream: { flavor: 'creamy', size: 'cup' }
+        icecream: { flavor: 'creamy', size: 'cup' },
+        'curd-dessert': { option: 'creamy' },
+        'curd-galette': { option: 'tomato-mozzarella' }
       },
       promoCode: '',
       promoDiscount: 0,
@@ -1093,41 +1061,78 @@
 
     function resolveProduct(product, variantOverride) {
       if (!product) return null;
-      if (!product.variants) {
-        return { ...product, baseId: product.id };
-      }
-      const sel = variantOverride || state.selectedVariants[product.id] || product.defaultVariant;
-      const flavorKey = product.variants.flavors[sel.flavor] ? sel.flavor : product.defaultVariant.flavor;
-      const sizeKey = product.variants.sizes[sel.size] ? sel.size : product.defaultVariant.size;
-      const flavorObj = product.variants.flavors[flavorKey];
-      const sizeObj = product.variants.sizes[sizeKey];
 
-      return {
-        id: `${product.id}__${flavorKey}__${sizeKey}`,
-        baseId: product.id,
-        category: product.category,
-        categoryLabel: product.categoryLabel,
-        name: `${flavorObj.name} (${sizeObj.shortLabel})`,
-        displayTitle: flavorObj.name,
-        weight: sizeObj.weight,
-        weightGrams: sizeObj.weightGrams,
-        price: sizeObj.price,
-        image: sizeObj.images[flavorKey],
-        shortDesc: flavorObj.shortDesc,
-        fullDesc: flavorObj.fullDesc,
-        composition: sizeObj.compositions[flavorKey],
-        shelfLife: product.shelfLife,
-        storage: product.storage,
-        kbju: flavorObj.kbju,
-        svg: sizeObj.svgs[flavorKey],
-        selectedFlavor: flavorKey,
-        selectedSize: sizeKey
-      };
+      if (product.options) {
+        const selKey = (variantOverride && variantOverride.option)
+          || (state.selectedVariants[product.id] && state.selectedVariants[product.id].option)
+          || product.defaultOption;
+        const optKey = product.options[selKey] ? selKey : product.defaultOption;
+        const opt = product.options[optKey];
+
+        return {
+          id: `${product.id}__opt__${optKey}`,
+          baseId: product.id,
+          category: product.category,
+          categoryLabel: product.categoryLabel,
+          name: opt.name || `${product.name} (${opt.buttonLabel})`,
+          displayTitle: opt.displayTitle || product.name,
+          weight: opt.weight || product.weight,
+          weightGrams: opt.weightGrams || product.weightGrams,
+          price: opt.price || product.price,
+          image: opt.image || product.image,
+          shortDesc: opt.shortDesc || product.shortDesc,
+          fullDesc: opt.fullDesc || product.fullDesc,
+          composition: opt.composition || product.composition,
+          shelfLife: opt.shelfLife || product.shelfLife,
+          storage: opt.storage || product.storage,
+          kbju: opt.kbju || product.kbju,
+          svg: opt.svg || product.svg,
+          selectedOption: optKey
+        };
+      }
+
+      if (product.variants) {
+        const sel = variantOverride || state.selectedVariants[product.id] || product.defaultVariant;
+        const flavorKey = product.variants.flavors[sel.flavor] ? sel.flavor : product.defaultVariant.flavor;
+        const sizeKey = product.variants.sizes[sel.size] ? sel.size : product.defaultVariant.size;
+        const flavorObj = product.variants.flavors[flavorKey];
+        const sizeObj = product.variants.sizes[sizeKey];
+
+        return {
+          id: `${product.id}__${flavorKey}__${sizeKey}`,
+          baseId: product.id,
+          category: product.category,
+          categoryLabel: product.categoryLabel,
+          name: `${flavorObj.name} (${sizeObj.shortLabel})`,
+          displayTitle: flavorObj.name,
+          weight: sizeObj.weight,
+          weightGrams: sizeObj.weightGrams,
+          price: sizeObj.price,
+          image: sizeObj.images[flavorKey],
+          shortDesc: flavorObj.shortDesc,
+          fullDesc: flavorObj.fullDesc,
+          composition: sizeObj.compositions[flavorKey],
+          shelfLife: product.shelfLife,
+          storage: product.storage,
+          kbju: flavorObj.kbju,
+          svg: sizeObj.svgs[flavorKey],
+          selectedFlavor: flavorKey,
+          selectedSize: sizeKey
+        };
+      }
+
+      return { ...product, baseId: product.id };
     }
 
     function getProductById(idOrCartId) {
       const direct = PRODUCTS.find(p => p.id === idOrCartId);
       if (direct) return resolveProduct(direct);
+
+      if (String(idOrCartId).includes('__opt__')) {
+        const [baseId, option] = String(idOrCartId).split('__opt__');
+        const base = PRODUCTS.find(p => p.id === baseId);
+        if (base) return resolveProduct(base, { option });
+      }
 
       if (String(idOrCartId).includes('__')) {
         const [baseId, flavor, size] = String(idOrCartId).split('__');
@@ -1140,7 +1145,9 @@
     function selectVariant(baseId, key, value) {
       if (!state.selectedVariants[baseId]) {
         const base = PRODUCTS.find(p => p.id === baseId);
-        state.selectedVariants[baseId] = { ...(base ? base.defaultVariant : {}) };
+        state.selectedVariants[baseId] = base && base.defaultVariant
+          ? { ...base.defaultVariant }
+          : (base && base.defaultOption ? { option: base.defaultOption } : {});
       }
       state.selectedVariants[baseId][key] = value;
       renderProducts();
@@ -1200,24 +1207,37 @@
         const qty = state.cart[product.id] || 0;
         const cardTitle = product.displayTitle || product.name;
 
-        const variantButtonsHtml = baseProduct.variants ? `
-          <div class="mt-3 space-y-1.5">
-            <div class="grid grid-cols-2 gap-1.5">
-              ${Object.entries(baseProduct.variants.flavors).map(([fKey, fVal]) => `
-                <button type="button" onclick="selectVariant('${baseProduct.id}', 'flavor', '${fKey}')" class="px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all cursor-pointer truncate ${product.selectedFlavor === fKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200/80 hover:border-meadow/50'}">
-                  ${fVal.buttonLabel}
+        let variantButtonsHtml = '';
+        if (baseProduct.variants) {
+          variantButtonsHtml = `
+            <div class="mt-3 space-y-1.5">
+              <div class="grid grid-cols-2 gap-1.5">
+                ${Object.entries(baseProduct.variants.flavors).map(([fKey, fVal]) => `
+                  <button type="button" onclick="selectVariant('${baseProduct.id}', 'flavor', '${fKey}')" class="px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all cursor-pointer truncate ${product.selectedFlavor === fKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200/80 hover:border-meadow/50'}">
+                    ${fVal.buttonLabel}
+                  </button>
+                `).join('')}
+              </div>
+              <div class="grid grid-cols-2 gap-1.5">
+                ${Object.entries(baseProduct.variants.sizes).map(([sKey, sVal]) => `
+                  <button type="button" onclick="selectVariant('${baseProduct.id}', 'size', '${sKey}')" class="px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all cursor-pointer truncate ${product.selectedSize === sKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200/80 hover:border-meadow/50'}">
+                    ${sVal.buttonLabel}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        } else if (baseProduct.options) {
+          variantButtonsHtml = `
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              ${Object.entries(baseProduct.options).map(([oKey, oVal]) => `
+                <button type="button" onclick="selectVariant('${baseProduct.id}', 'option', '${oKey}')" class="flex-1 min-w-[46%] px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all cursor-pointer truncate ${product.selectedOption === oKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200/80 hover:border-meadow/50'}">
+                  ${oVal.buttonLabel}
                 </button>
               `).join('')}
             </div>
-            <div class="grid grid-cols-2 gap-1.5">
-              ${Object.entries(baseProduct.variants.sizes).map(([sKey, sVal]) => `
-                <button type="button" onclick="selectVariant('${baseProduct.id}', 'size', '${sKey}')" class="px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all cursor-pointer truncate ${product.selectedSize === sKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200/80 hover:border-meadow/50'}">
-                  ${sVal.buttonLabel}
-                </button>
-              `).join('')}
-            </div>
-          </div>
-        ` : '';
+          `;
+        }
 
         return `
           <article class="bg-white rounded-2xl border border-stone-200/70 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col overflow-hidden group">
@@ -1323,24 +1343,37 @@
       const packFat = (product.kbju.fat * factor).toFixed(1);
       const packCarbs = (product.kbju.carbs * factor).toFixed(1);
 
-      const modalVariantHtml = baseProduct.variants ? `
-        <div class="space-y-2 pt-1">
-          <div class="grid grid-cols-2 gap-2">
-            ${Object.entries(baseProduct.variants.flavors).map(([fKey, fVal]) => `
-              <button type="button" onclick="selectVariant('${baseProduct.id}', 'flavor', '${fKey}')" class="px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${product.selectedFlavor === fKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200 hover:border-meadow/50'}">
-                ${fVal.buttonLabel}
+      let modalVariantHtml = '';
+      if (baseProduct.variants) {
+        modalVariantHtml = `
+          <div class="space-y-2 pt-1">
+            <div class="grid grid-cols-2 gap-2">
+              ${Object.entries(baseProduct.variants.flavors).map(([fKey, fVal]) => `
+                <button type="button" onclick="selectVariant('${baseProduct.id}', 'flavor', '${fKey}')" class="px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${product.selectedFlavor === fKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200 hover:border-meadow/50'}">
+                  ${fVal.buttonLabel}
+                </button>
+              `).join('')}
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              ${Object.entries(baseProduct.variants.sizes).map(([sKey, sVal]) => `
+                <button type="button" onclick="selectVariant('${baseProduct.id}', 'size', '${sKey}')" class="px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${product.selectedSize === sKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200 hover:border-meadow/50'}">
+                  ${sVal.buttonLabel}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else if (baseProduct.options) {
+        modalVariantHtml = `
+          <div class="flex flex-wrap gap-2 pt-1">
+            ${Object.entries(baseProduct.options).map(([oKey, oVal]) => `
+              <button type="button" onclick="selectVariant('${baseProduct.id}', 'option', '${oKey}')" class="flex-1 min-w-[46%] px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${product.selectedOption === oKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200 hover:border-meadow/50'}">
+                ${oVal.buttonLabel}
               </button>
             `).join('')}
           </div>
-          <div class="grid grid-cols-2 gap-2">
-            ${Object.entries(baseProduct.variants.sizes).map(([sKey, sVal]) => `
-              <button type="button" onclick="selectVariant('${baseProduct.id}', 'size', '${sKey}')" class="px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${product.selectedSize === sKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200 hover:border-meadow/50'}">
-                ${sVal.buttonLabel}
-              </button>
-            `).join('')}
-          </div>
-        </div>
-      ` : '';
+        `;
+      }
 
       const modal = document.getElementById('product-modal');
       modal.dataset.baseId = baseProduct.id;
