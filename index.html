@@ -871,6 +871,95 @@
           }
         ]
       },
+		{
+        id: 'curd-galette',
+        category: 'semi-finished',
+        categoryLabel: 'Полуфабрикаты',
+        name: 'Галета творожная (полуфабрикат)',
+        weight: '1 шт.',
+        weightGrams: 600,
+        price: 1500,
+        image: 'images/galette-tomato-mozzarella.jpg',
+        shortDesc: 'Домашняя открытая галета на рассыпчатом творожном тесте — остаётся только запечь в духовке.',
+        fullDesc: 'Ремесленный полуфабрикат ручной лепки на нежном тесте из фермерского козьего творога и сливочного масла. Галета полностью сформирована и заморожена: достаточно переложить её на противень и запечь в духовке 25–30 минут при 180 °C до румяной корочки. Три начинки на выбор: томат-моцарелла, клубника или груша-сыр.',
+        composition: 'Творог из козьего молока, масло сливочное из козьего молока, мука пшеничная высшего сорта, яйцо куриное, соль, начинка в зависимости от вкуса.',
+        shelfLife: '30 суток',
+        storage: 'Хранить в морозильной камере при температуре -18 °C (выпекать без разморозки 25–30 мин при 180 °C)',
+        kbju: { kcal: 235, protein: 9.5, fat: 12.0, carbs: 22.0 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
+          <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
+          <circle cx="100" cy="102" r="42" fill="#FFFBEB"/>
+          <circle cx="86" cy="90" r="11" fill="#DC2626"/>
+          <circle cx="114" cy="92" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+          <circle cx="112" cy="115" r="11" fill="#DC2626"/>
+          <circle cx="88" cy="114" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+          <path d="M97 100c4-6 11-6 13-2-4 4-9 4-13 2z" fill="#2E5A36"/>
+        </svg>`,
+        variants: [
+          {
+            id: 'tomato-mozzarella',
+            label: 'Томат-моцарелла',
+            name: 'Томат-моцарелла',
+            weight: '1 шт.',
+            weightGrams: 600,
+            price: 1500,
+            image: 'images/galette-tomato-mozzarella.jpg',
+            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, сыр моцарелла из козьего молока, томаты свежие, базилик, прованские травы, соль.',
+            kbju: { kcal: 235, protein: 9.5, fat: 12.0, carbs: 22.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
+              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
+              <circle cx="100" cy="102" r="42" fill="#FFFBEB"/>
+              <circle cx="86" cy="90" r="11" fill="#DC2626"/>
+              <circle cx="114" cy="92" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+              <circle cx="112" cy="115" r="11" fill="#DC2626"/>
+              <circle cx="88" cy="114" r="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+              <path d="M97 100c4-6 11-6 13-2-4 4-9 4-13 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          {
+            id: 'strawberry',
+            label: 'Клубника',
+            name: 'Клубника',
+            weight: '1 шт.',
+            weightGrams: 600,
+            price: 1500,
+            image: 'images/galette-strawberry.jpg',
+            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, клубника, сахар, кукурузный крахмал, ваниль, соль.',
+            kbju: { kcal: 245, protein: 7.0, fat: 10.5, carbs: 30.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
+              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
+              <circle cx="100" cy="102" r="42" fill="#FFE4E6"/>
+              <path d="M88 82c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#E11D48"/>
+              <path d="M113 85c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
+              <path d="M92 106c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
+              <path d="M114 108c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#E11D48"/>
+            </svg>`
+          },
+          {
+            id: 'pear-cheese',
+            label: 'Груша-сыр',
+            name: 'Груша-сыр',
+            weight: '1 шт.',
+            weightGrams: 600,
+            price: 1500,
+            image: 'images/galette-pear-cheese.jpg',
+            composition: 'Творог из козьего молока, масло сливочное, мука пшеничная в/с, яйцо, груша свежая, сыр из козьего молока, грецкий орех, мёд, соль.',
+            kbju: { kcal: 260, protein: 8.8, fat: 13.0, carbs: 27.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="66" ry="14" fill="#E5E7EB"/>
+              <circle cx="100" cy="102" r="56" fill="#E6B86A" stroke="#C68B3A" stroke-width="3"/>
+              <circle cx="100" cy="102" r="42" fill="#FEF9C3"/>
+              <path d="M78 96c6-12 18-14 24-6-6 8-16 10-24 6z" fill="#D9F99D" stroke="#84CC16" stroke-width="2"/>
+              <path d="M102 112c6-12 18-14 24-6-6 8-16 10-24 6z" fill="#D9F99D" stroke="#84CC16" stroke-width="2"/>
+              <rect x="104" y="83" width="14" height="12" rx="3" fill="#FDE047" stroke="#EAB308" stroke-width="1.5"/>
+              <rect x="82" y="106" width="14" height="12" rx="3" fill="#FDE047" stroke="#EAB308" stroke-width="1.5"/>
+            </svg>`
+          }
+        ]
+      },
       {
         id: 'icecream',
         category: 'desserts',
