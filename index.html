@@ -1071,7 +1071,158 @@
             </svg>`
           }
         }
-      }
+      },
+		{
+        id: 'syrniki',
+        category: 'semi-finished',
+        categoryLabel: 'Полуфабрикаты',
+        name: 'Сырники (полуфабрикат)',
+        weight: '500 г',
+        weightGrams: 500,
+        price: 1000,
+        shelfLife: '30 суток',
+        storage: 'Хранить в морозильной камере при температуре −18 °C (обжарить на сковороде по 3–4 мин с каждой стороны или запечь в духовке)',
+        defaultOption: 'classic',
+        options: {
+          classic: {
+            buttonLabel: 'Классические',
+            name: 'Сырники классические (полуфабрикат)',
+            displayTitle: 'Сырники (полуфабрикат)',
+            weight: '500 г',
+            weightGrams: 500,
+            price: 1000,
+            image: 'images/syrniki-classic.jpg',
+            shortDesc: 'Нежные домашние сырники из фермерского козьего творога с натуральной ванилью.',
+            fullDesc: 'Ремесленные сырники ручной лепки из отборного козьего творога, куриного яйца и натуральной ванили с минимумом муки. Заморожены шоковым способом: достаточно обжарить на медленном огне до золотистой корочки или запечь в духовке.',
+            composition: 'Творог из козьего молока, яйцо куриное, мука пшеничная высшего сорта, сахар, натуральная ваниль, соль.',
+            kbju: { kcal: 215, protein: 14.5, fat: 8.5, carbs: 20.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="68" ry="15" fill="#E5E7EB"/>
+              <ellipse cx="100" cy="144" rx="64" ry="13" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+              <ellipse cx="82" cy="126" rx="34" ry="14" fill="#E6A957" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="116" cy="116" rx="34" ry="14" fill="#F0B96B" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="94" cy="100" rx="34" ry="14" fill="#F6C87E" stroke="#C58534" stroke-width="2.5"/>
+              <circle cx="88" cy="98" r="2" fill="#92400E" opacity="0.6"/>
+              <circle cx="102" cy="102" r="2" fill="#92400E" opacity="0.6"/>
+            </svg>`
+          },
+          raisin: {
+            buttonLabel: 'С изюмом',
+            name: 'Сырники с изюмом (полуфабрикат)',
+            displayTitle: 'Сырники (полуфабрикат)',
+            weight: '500 г',
+            weightGrams: 500,
+            price: 1000,
+            image: 'images/syrniki-raisin.jpg',
+            shortDesc: 'Пышные сырники из козьего творога с отборным сладким изюмом и ванилью.',
+            fullDesc: 'Классические домашние сырники из фермерского козьего творога с добавлением мягкого отборного изюма. Естественная сладость сухофруктов делает завтрак ещё насыщеннее и ароматнее.',
+            composition: 'Творог из козьего молока, яйцо куриное, мука пшеничная высшего сорта, сахар, изюм отборный, натуральная ваниль, соль.',
+            kbju: { kcal: 230, protein: 13.5, fat: 8.0, carbs: 26.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="68" ry="15" fill="#E5E7EB"/>
+              <ellipse cx="100" cy="144" rx="64" ry="13" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+              <ellipse cx="82" cy="126" rx="34" ry="14" fill="#E6A957" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="116" cy="116" rx="34" ry="14" fill="#F0B96B" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="94" cy="100" rx="34" ry="14" fill="#F6C87E" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="84" cy="99" rx="4.5" ry="3" fill="#581C38"/>
+              <ellipse cx="103" cy="101" rx="4.5" ry="3" fill="#581C38"/>
+              <ellipse cx="122" cy="115" rx="4" ry="2.8" fill="#581C38"/>
+            </svg>`
+          },
+          chocolate: {
+            buttonLabel: 'С шоколадом',
+            name: 'Сырники с шоколадом (полуфабрикат)',
+            displayTitle: 'Сырники (полуфабрикат)',
+            weight: '500 г',
+            weightGrams: 500,
+            price: 1000,
+            image: 'images/syrniki-chocolate.jpg',
+            shortDesc: 'Нежные творожные сырники с кусочками натурального шоколада внутри.',
+            fullDesc: 'Сырники ручной лепки из фермерского козьего творога с добавлением капель натурального шоколада, которые при обжаривании или запекании превращаются в тёплую шоколадную начинку.',
+            composition: 'Творог из козьего молока, яйцо куриное, мука пшеничная высшего сорта, сахар, натуральный шоколад (какао тёртое, масло какао, сахар), соль.',
+            kbju: { kcal: 245, protein: 14.0, fat: 11.0, carbs: 22.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="68" ry="15" fill="#E5E7EB"/>
+              <ellipse cx="100" cy="144" rx="64" ry="13" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+              <ellipse cx="82" cy="126" rx="34" ry="14" fill="#E6A957" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="116" cy="116" rx="34" ry="14" fill="#F0B96B" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="94" cy="100" rx="34" ry="14" fill="#F6C87E" stroke="#C58534" stroke-width="2.5"/>
+              <circle cx="85" cy="99" r="3.5" fill="#4E301C"/>
+              <circle cx="102" cy="101" r="3.5" fill="#4E301C"/>
+              <circle cx="122" cy="115" r="3.5" fill="#4E301C"/>
+            </svg>`
+          },
+          raspberry: {
+            buttonLabel: 'С малиной',
+            name: 'Сырники с малиной (полуфабрикат)',
+            displayTitle: 'Сырники (полуфабрикат)',
+            weight: '500 г',
+            weightGrams: 500,
+            price: 1000,
+            image: 'images/syrniki-raspberry.jpg',
+            shortDesc: 'Воздушные сырники из козьего творога с ароматной садовой малиной.',
+            fullDesc: 'Домашние сырники из нежного козьего творога со спелыми ягодами малины. Яркая ягодная кислинка и аромат лета в каждой порции.',
+            composition: 'Творог из козьего молока, яйцо куриное, мука пшеничная высшего сорта, сахар, малина свежемороженая, кукурузный крахмал, соль.',
+            kbju: { kcal: 205, protein: 13.2, fat: 7.8, carbs: 20.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="68" ry="15" fill="#E5E7EB"/>
+              <ellipse cx="100" cy="144" rx="64" ry="13" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+              <ellipse cx="82" cy="126" rx="34" ry="14" fill="#E6A957" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="116" cy="116" rx="34" ry="14" fill="#F0B96B" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="94" cy="100" rx="34" ry="14" fill="#F6C87E" stroke="#C58534" stroke-width="2.5"/>
+              <circle cx="87" cy="99" r="4" fill="#BE185D"/>
+              <circle cx="103" cy="101" r="4" fill="#DB2777"/>
+              <circle cx="121" cy="115" r="3.5" fill="#BE185D"/>
+            </svg>`
+          },
+          lemon: {
+            buttonLabel: 'С лимоном',
+            name: 'Сырники с лимоном (полуфабрикат)',
+            displayTitle: 'Сырники (полуфабрикат)',
+            weight: '500 г',
+            weightGrams: 500,
+            price: 1000,
+            image: 'images/syrniki-lemon.jpg',
+            shortDesc: 'Нежные сырники из фермерского козьего творога с освежающей лимонной цедрой.',
+            fullDesc: 'Сырники ручной работы из козьего творога с добавлением тонкой цедры и капли сока свежего лимона. Лёгкий цитрусовый аромат подчёркивает сливочный вкус творога.',
+            composition: 'Творог из козьего молока, яйцо куриное, мука пшеничная высшего сорта, сахар, цедра и сок свежего лимона, соль.',
+            kbju: { kcal: 210, protein: 13.8, fat: 8.0, carbs: 20.8 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="68" ry="15" fill="#E5E7EB"/>
+              <ellipse cx="100" cy="144" rx="64" ry="13" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+              <ellipse cx="82" cy="126" rx="34" ry="14" fill="#E6A957" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="116" cy="116" rx="34" ry="14" fill="#F0B96B" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="94" cy="100" rx="34" ry="14" fill="#F6C87E" stroke="#C58534" stroke-width="2.5"/>
+              <path d="M84 99c3-2 6-1 8 1" stroke="#EAB308" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M100 101c3-2 6-1 8 1" stroke="#EAB308" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M119 115c3-2 6-1 8 1" stroke="#EAB308" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>`
+          },
+          pear: {
+            buttonLabel: 'С грушей',
+            name: 'Сырники с грушей (полуфабрикат)',
+            displayTitle: 'Сырники (полуфабрикат)',
+            weight: '500 г',
+            weightGrams: 500,
+            price: 1000,
+            image: 'images/syrniki-pear.jpg',
+            shortDesc: 'Домашние сырники из козьего творога с кусочками спелой сочной груши.',
+            fullDesc: 'Нежные сырники ручной лепки из фермерского козьего творога с добавлением кусочков сладкой спелой груши и щепотки корицы. Сочные внутри с аппетитной румяной корочкой снаружи.',
+            composition: 'Творог из козьего молока, яйцо куриное, мука пшеничная высшего сорта, сахар, груша свежая, корица, соль.',
+            kbju: { kcal: 208, protein: 13.4, fat: 7.8, carbs: 21.2 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="148" rx="68" ry="15" fill="#E5E7EB"/>
+              <ellipse cx="100" cy="144" rx="64" ry="13" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+              <ellipse cx="82" cy="126" rx="34" ry="14" fill="#E6A957" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="116" cy="116" rx="34" ry="14" fill="#F0B96B" stroke="#C58534" stroke-width="2.5"/>
+              <ellipse cx="94" cy="100" rx="34" ry="14" fill="#F6C87E" stroke="#C58534" stroke-width="2.5"/>
+              <rect x="84" y="96" width="7" height="5" rx="2" fill="#BEF264" stroke="#65A30D" stroke-width="1"/>
+              <rect x="100" y="98" width="7" height="5" rx="2" fill="#BEF264" stroke="#65A30D" stroke-width="1"/>
+              <rect x="119" y="112" width="7" height="5" rx="2" fill="#BEF264" stroke="#65A30D" stroke-width="1"/>
+            </svg>`
+          }
+        }
+      },
     ];
 
     // =========================================================================
