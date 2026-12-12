@@ -751,6 +751,7 @@
           <path d="M100 80c4-6 12-6 14-2-4 4-10 4-14 2z" fill="#2E5A36"/>
         </svg>`
       },
+		
       {
         id: 'moti',
         category: 'desserts',
@@ -772,6 +773,103 @@
           <circle cx="88" cy="106" r="5" fill="#2E5A36" opacity="0.25"/>
           <circle cx="112" cy="112" r="4" fill="#2E5A36" opacity="0.25"/>
         </svg>`
+      },
+		{
+        id: 'curd-dessert',
+        category: 'desserts',
+        categoryLabel: 'Десерты',
+        name: 'Творожный десерт',
+        weight: '250 г',
+        weightGrams: 250,
+        price: 380,
+        image: 'images/curd-dessert-creamy.jpg',
+        shortDesc: 'Воздушный фермерский десерт из нежного козьего творога, свежих сливок и молока.',
+        fullDesc: 'Нежный взбитый творожный десерт из натурального козьего творога, фермерских сливок и цельного молока. Обладает лёгкой кремовой текстурой без специфического запаха и представлен в четырёх вкусах на выбор: классическом сливочном, шоколадном, вишнёвом и клубничном.',
+        composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная добавка в зависимости от вкуса (ваниль, какао, вишня или клубника).',
+        shelfLife: '7 суток',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        kbju: { kcal: 215, protein: 7.5, fat: 14.0, carbs: 14.5 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+          <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FFFDF7" stroke="#D6CFC2" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#FEF9EC" stroke="#D6CFC2" stroke-width="2.5"/>
+          <circle cx="94" cy="52" r="4" fill="#D97706"/>
+          <path d="M98 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+        </svg>`,
+        variants: [
+          {
+            id: 'creamy',
+            label: 'Сливочный',
+            name: 'Сливочный',
+            weight: '250 г',
+            weightGrams: 250,
+            price: 380,
+            image: 'images/curd-dessert-creamy.jpg',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная ваниль.',
+            kbju: { kcal: 215, protein: 7.5, fat: 14.0, carbs: 14.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FFFDF7" stroke="#D6CFC2" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#FEF9EC" stroke="#D6CFC2" stroke-width="2.5"/>
+              <circle cx="94" cy="52" r="4" fill="#D97706"/>
+              <path d="M98 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          {
+            id: 'chocolate',
+            label: 'Шоколадный',
+            name: 'Шоколадный',
+            weight: '250 г',
+            weightGrams: 250,
+            price: 380,
+            image: 'images/curd-dessert-chocolate.jpg',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральное какао.',
+            kbju: { kcal: 230, protein: 8.0, fat: 14.5, carbs: 16.5 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#6B442A" stroke="#4E301C" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#7C5134" stroke="#4E301C" stroke-width="2.5"/>
+              <rect x="88" y="45" width="14" height="10" rx="2" transform="rotate(-15 88 45)" fill="#3E2514"/>
+              <path d="M101 50c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          {
+            id: 'cherry',
+            label: 'Вишнёвый',
+            name: 'Вишнёвый',
+            weight: '250 г',
+            weightGrams: 250,
+            price: 380,
+            image: 'images/curd-dessert-cherry.jpg',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная вишня.',
+            kbju: { kcal: 205, protein: 7.0, fat: 12.5, carbs: 16.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#F9D5DC" stroke="#D8A7B1" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#9F1239"/>
+              <circle cx="95" cy="51" r="7" fill="#881337"/>
+              <path d="M100 47c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          },
+          {
+            id: 'strawberry',
+            label: 'Клубничный',
+            name: 'Клубничный',
+            weight: '250 г',
+            weightGrams: 250,
+            price: 380,
+            image: 'images/curd-dessert-strawberry.jpg',
+            composition: 'Сливки из козьего молока, творог из козьего молока, цельное козье молоко, сахар, натуральная клубника.',
+            kbju: { kcal: 205, protein: 7.0, fat: 12.5, carbs: 16.0 },
+            svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+              <ellipse cx="100" cy="154" rx="52" ry="12" fill="#E5E7EB"/>
+              <path d="M62 74h76l-8 72c-1 6-6 10-12 10H82c-6 0-11-4-12-10l-8-72z" fill="#FDE2E4" stroke="#E2B4B9" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M58 74c0-12 18-20 42-20s42 8 42 20H58z" fill="#E11D48"/>
+              <path d="M95 44c5 0 8 4 8 8 0 5-8 10-8 10s-8-5-8-10c0-4 3-8 8-8z" fill="#F43F5E"/>
+              <path d="M101 47c5-7 14-7 17-2-5 5-12 5-17 2z" fill="#2E5A36"/>
+            </svg>`
+          }
+        ]
       },
       {
         id: 'icecream',
