@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Алёнкин луг — Семейная ферма в Истре | Натуральная козья молочная продукция и десерты</title>
+  <meta name="description" content="Семейное крестьянско-фермерское хозяйство «Алёнкин луг» (г.о. Истра, д. Загорье). Цельное козье молоко без специфического запаха, фирменная сгущёнка, домашние сыры и десерты с доставкой." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAFAFA',
+            meadow: {
+              DEFAULT: '#2E5A36',
+              dark: '#234629',
+              light: '#EBF2EC',
+            },
+            sand: '#F3ECE1',
+            studio: '#F5F5F7',
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(24, 39, 27, 0.08)',
+            card: '0 4px 20px -4px rgba(0, 0, 0, 0.04)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #1A221C;
+      font-family: 'Manrope', sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-meadow selection:text-white">
+
+  <!-- ФИКСИРОВАННАЯ ШАПКА -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
+      <!-- Логотип -->
+      <a href="#" class="flex items-center gap-3 group">
+        <img src="images/logo.png" alt="Алёнкин луг" class="w-10 h-10 rounded-xl object-contain">
+        <div>
+          <span class="block text-lg font-extrabold tracking-tight text-stone-900 leading-none">Алёнкин луг</span>
+          <span class="block text-[11px] font-medium text-stone-500 mt-0.5">Семейная ферма • Истра</span>
+        </div>
+      </a>
+
+      <!-- Навигация -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-stone-600">
+        <a href="#catalog" class="hover:text-meadow transition-colors">Каталог</a>
+        <a href="#about" class="hover:text-meadow transition-colors">О ферме</a>
+        <a href="#reviews" class="hover:text-meadow transition-colors">Отзывы</a>
+        <a href="#delivery" class="hover:text-meadow transition-colors">Доставка и оплата</a>
+      </nav>
+
+      <!-- Контакты и корзина -->
+      <div class="flex items-center gap-3 sm:gap-5">
+        <a href="tel:+79776424604" class="hidden lg:flex flex-col items-end text-right group">
+          <span class="text-sm font-bold text-stone-900 group-hover:text-meadow transition-colors">+7 (977) 642-46-04</span>
+          <span class="text-[11px] text-stone-500">Ежедневно до 18:00</span>
+        </a>
+
+        <button type="button" onclick="openCart()" class="relative flex items-center gap-2.5 bg-meadow hover:bg-meadow-dark text-white px-4 py-2.5 rounded-2xl text-sm font-semibold transition-all shadow-sm active:scale-[0.98] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span class="hidden sm:inline">Корзина</span>
+          <span id="header-cart-badge" class="bg-white text-meadow text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+          <span id="header-cart-total" class="hidden md:inline text-xs font-bold text-emerald-100 border-l border-white/20 pl-2.5">0 ₽</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO-БЛОК -->
+  <section class="relative overflow-hidden pt-8 pb-14 sm:pt-12 sm:pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl border border-stone-200/70 shadow-soft p-6 sm:p-10 lg:p-14 grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Рейтинг Яндекс Карт -->
+         <a href="https://yandex.com/maps/-/CXs-AC4x" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-stone-200/70 text-xs 		font-medium text-stone-700 hover:opacity-80 transition-opacity cursor-pointer">
+ 		<span class="text-amber-500">★</span>
+ 			 <span class="font-bold text-stone-900">4.7</span>
+ 			 <span>на Яндекс Картах</span>
+  		<span>•</span>
+ 			 <span>г.о. Истра, д. Загорье</span>
+		</a>
+          <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-stone-900 leading-[1.15] tracking-tight">
+            Натуральная молочная продукция из Истры без специфического запаха и авторские десерты с доставкой
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-2xl">
+            Разводим племенных зааненских коз, варим густую домашнюю сгущёнку, ремесленные сыры и готовим нежные десерты без консервантов и растительных жиров.
+          </p>
+
+          <!-- Триггеры качества -->
+          <div class="grid sm:grid-cols-3 gap-3 pt-1">
+            <div class="flex items-center gap-2.5 bg-cream border border-stone-200/70 rounded-2xl p-3">
+              <div class="w-8 h-8 rounded-xl bg-meadow-light text-meadow flex items-center justify-center shrink-0 font-bold text-sm">✓</div>
+              <span class="text-xs font-semibold text-stone-800 leading-snug">Племенные зааненские козы</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-cream border border-stone-200/70 rounded-2xl p-3">
+              <div class="w-8 h-8 rounded-xl bg-meadow-light text-meadow flex items-center justify-center shrink-0 font-bold text-sm">✓</div>
+              <span class="text-xs font-semibold text-stone-800 leading-snug">100% натуральный состав</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-cream border border-stone-200/70 rounded-2xl p-3">
+              <div class="w-8 h-8 rounded-xl bg-meadow-light text-meadow flex items-center justify-center shrink-0 font-bold text-sm">✓</div>
+              <span class="text-xs font-semibold text-stone-800 leading-snug">Свежая утренняя фасовка</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#catalog" class="inline-flex items-center justify-center gap-2 bg-meadow hover:bg-meadow-dark text-white font-bold text-sm sm:text-base px-7 py-4 rounded-2xl transition-all shadow-sm">
+              Перейти в каталог
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+            <a href="#delivery" class="inline-flex items-center justify-center bg-sand hover:bg-stone-200/70 text-stone-900 font-bold text-sm sm:text-base px-6 py-4 rounded-2xl transition-colors">
+              Условия доставки
+            </a>
+          </div>
+        </div>
+
+        <!-- Правая карточка с витриной преимуществ -->
+        <div class="lg:col-span-5">
+          <div class="bg-studio rounded-3xl p-6 sm:p-8 border border-stone-200/60 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-meadow bg-meadow-light px-3 py-1 rounded-full">Свежий удой • Истра</span>
+              <span class="text-xs font-semibold text-stone-500">Бесплатная доставка от 3 000 ₽</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3.5">
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">0%</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">Козьего запаха</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Особенности породы и чистота содержания</div>
+              </div>
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">24 ч</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">От дойки до стола</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Фасуем строго под ваш заказ</div>
+              </div>
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">8</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">Фермерских хитов</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Молоко, сгущёнка, творог, сыры и десерты</div>
+              </div>
+              <div class="bg-white rounded-2xl p-4 shadow-card">
+                <div class="text-2xl font-extrabold text-meadow">LUG10</div>
+                <div class="text-xs font-semibold text-stone-800 mt-1">Скидка 10%</div>
+                <div class="text-[11px] text-stone-500 mt-0.5">Промокод на первый заказ в корзине</div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 border border-stone-200/60 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-bold text-stone-900">Самовывоз с фермы</div>
+                <div class="text-xs text-stone-500 mt-0.5">МО, г.о. Истра, рядом с д. Загорье</div>
+              </div>
+              <span class="text-xs font-bold text-meadow bg-meadow-light px-3 py-1.5 rounded-xl shrink-0">0 ₽</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАТАЛОГ ТОВАРОВ -->
+  <section id="catalog" class="py-10 sm:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-meadow">Свежая продукция</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1">Каталог фермы «Алёнкин луг»</h2>
+          <p class="text-sm text-stone-500 mt-1">Нажмите на фото или название товара, чтобы посмотреть подробный состав, условия хранения и КБЖУ</p>
+        </div>
+
+        <!-- Вкладки категорий -->
+        <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button type="button" data-category="all" class="filter-btn active px-4 py-2.5 rounded-2xl text-sm font-bold bg-meadow text-white transition-all whitespace-nowrap cursor-pointer">
+            Все товары
+          </button>
+          <button type="button" data-category="dairy" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-meadow transition-all whitespace-nowrap cursor-pointer">
+            Молочная продукция
+          </button>
+          <button type="button" data-category="cheese" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-meadow transition-all whitespace-nowrap cursor-pointer">
+            Сыры
+          </button>
+          <button type="button" data-category="desserts" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-meadow transition-all whitespace-nowrap cursor-pointer">
+            Десерты
+          </button>
+        </div>
+      </div>
+
+      <!-- Сетка карточек -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- БЛОК «О ФЕРМЕ» И ОТЗЫВЫ -->
+  <section id="about" class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <!-- О ферме -->
+      <div class="bg-white rounded-3xl border border-stone-200/70 shadow-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-meadow bg-meadow-light px-3 py-1 rounded-full">О семейном хозяйстве</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900">Семейная ферма рядом с деревней Загорье в Истринском округе</h2>
+          <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+            «Алёнкин луг» — это небольшое крестьянско-фермерское хозяйство в экологически чистом районе Московской области. Мы специализируемся на племенных зааненских козах, чьё молоко ценится за мягкий сливочный вкус без характерного запаха.
+          </p>
+          <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+            Каждую партию молока, творога и сыра мы делаем вручную небольшими объёмами, а для любителей сладкого готовим фирменную козью сгущёнку, нежные моти и муссовые пирожные исключительно на натуральных ингредиентах.
+          </p>
+        </div>
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Чистый рацион</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Луговое разнотравье, отборное сено и зерновые смеси без гормонов роста и антибиотиков.</p>
+          </div>
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Бережная пастеризация</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Сохраняем природные витамины, кальций и легкоусвояемый белок козьего молока.</p>
+          </div>
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Честный состав</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Никакого сухого молока, заменителей молочного жира, крахмала и консервантов.</p>
+          </div>
+          <div class="bg-sand/70 rounded-2xl p-5">
+            <div class="text-sm font-extrabold text-stone-900">Открыты для гостей</div>
+            <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">Заказ можно забрать лично на ферме в г.о. Истра ежедневно до 18:00.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Отзывы -->
+      <div id="reviews">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-meadow">Мнение покупателей</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1">Отзывы о нашей продукции</h2>
+          </div>
+          <div class="inline-flex items-center gap-2 bg-white border border-stone-200 px-4 py-2 rounded-2xl text-sm font-bold text-stone-800">
+            <span class="text-amber-500">★★★★★</span>
+            <span>Рейтинг 4.7 на Яндекс Картах</span>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-500 text-sm">★★★★★</span>
+                <span class="text-xs text-stone-400">Яндекс Карты</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                «Раньше с осторожностью относилась к козьему молоку, но здесь оно действительно без всякого запаха — нежное, чуть сладковатое! Дети пьют с удовольствием, а фирменная сгущёнка просто выше всяких похвал.»
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-sm font-bold text-stone-900">Елена М.</span>
+              <span class="text-xs text-stone-500">г. Истра</span>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-500 text-sm">★★★★★</span>
+                <span class="text-xs text-stone-400">Яндекс Карты</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                «Заказываем сыр „Семендяйка“, Адыгейский и косичку уже не первый раз. Чувствуется, что продукт свежий и натуральный, без лишней соли. Привозят всё аккуратно упакованным, точно ко времени.»
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-sm font-bold text-stone-900">Дмитрий К.</span>
+              <span class="text-xs text-stone-500">Красногорск</span>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-amber-500 text-sm">★★★★★</span>
+                <span class="text-xs text-stone-400">Яндекс Карты</span>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                «Очень уютная семейная ферма! Брали деревенский творог и на пробу муссовые пирожные с моти — десерты лёгкие, не приторные, с натуральным вкусом. Теперь мы ваши постоянные покупатели.»
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-sm font-bold text-stone-900">Анна С.</span>
+              <span class="text-xs text-stone-500">Москва</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК ДОСТАВКИ, ХРАНЕНИЯ И ОПЛАТЫ -->
+  <section id="delivery" class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-meadow">Сервис и свежесть</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1">Доставка, хранение и оплата</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-meadow-light text-meadow flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-stone-900">Доставка по Истре, МО и Москве</h3>
+          <ul class="text-sm text-stone-600 space-y-2 leading-relaxed">
+            <li>• <strong>Бесплатно</strong> при заказе от <strong>3 000 ₽</strong>.</li>
+            <li>• При заказе до 3 000 ₽: по г.о. Истра — <strong>250 ₽</strong>, Москва и МО — <strong>450 ₽</strong>.</li>
+            <li>• Доставляем в термосумках с соблюдением температурного режима +2…+6 °C.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-sand text-stone-800 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-stone-900">Самовывоз с фермы</h3>
+          <ul class="text-sm text-stone-600 space-y-2 leading-relaxed">
+            <li>• <strong>Бесплатно</strong> при любой сумме заказа.</li>
+            <li>• Адрес: Московская область, г.о. Истра, рядом с д. Загорье.</li>
+            <li>• Выдача заказов ежедневно до <strong>18:00</strong> по предварительному оформлению.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-stone-200/70 p-6 shadow-card space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-meadow-light text-meadow flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-stone-900">Удобная оплата</h3>
+          <ul class="text-sm text-stone-600 space-y-2 leading-relaxed">
+            <li>• Банковской картой онлайн на сайте.</li>
+            <li>• По СБП (QR-коду) без комиссии.</li>
+            <li>• Наличными или переводом при получении заказа.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="bg-white border-t border-stone-200/80 pt-12 pb-10 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-stone-100">
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <img src="images/logo.png" alt="Алёнкин луг" class="w-9 h-9 rounded-xl object-contain">
+            <span class="text-lg font-extrabold text-stone-900">Алёнкин луг</span>
+          </div>
+          <p class="text-xs text-stone-500 leading-relaxed">
+            Семейное крестьянско-фермерское хозяйство. Племенные зааненские козы, натуральная молочная продукция и ремесленные сыры.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-stone-900 mb-3">Навигация</h4>
+          <ul class="space-y-2 text-sm text-stone-600">
+            <li><a href="#catalog" class="hover:text-meadow transition-colors">Каталог продукции</a></li>
+            <li><a href="#about" class="hover:text-meadow transition-colors">О нашей ферме</a></li>
+            <li><a href="#reviews" class="hover:text-meadow transition-colors">Отзывы покупателей</a></li>
+            <li><a href="#delivery" class="hover:text-meadow transition-colors">Доставка и оплата</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-stone-900 mb-3">Контакты</h4>
+          <ul class="space-y-2 text-sm text-stone-600">
+            <li><a href="tel:+79776424604" class="font-bold text-stone-900 hover:text-meadow transition-colors">+7 (977) 642-46-04</a></li>
+            <li>Режим работы: ежедневно до 18:00</li>
+            <li>Московская область, г.о. Истра, рядом с д. Загорье</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-stone-900 mb-3">Информация</h4>
+          <p class="text-xs text-stone-500 leading-relaxed">
+            КФХ «Алёнкин луг». Вся продукция проходит ветеринарный контроль и фасуется в день доставки.
+          </p>
+          <div class="mt-3 inline-flex items-center gap-1.5 bg-sand px-3 py-1.5 rounded-xl text-xs font-bold text-stone-800">
+            <span class="text-amber-500">★</span> 4.7 на Яндекс Картах
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+        <span>© 2026 Семейная ферма «Алёнкин луг». Все права защищены.</span>
+        <span>Промокод на первый заказ: <strong class="text-stone-600">LUG10</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО ТОВАРА (КБЖУ И ПОДРОБНОСТИ) -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/50 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone-200 animate-fade-in">
+      <div class="sticky top-0 bg-white/95 backdrop-blur-xs px-6 py-4 border-b border-stone-100 flex items-center justify-between z-10">
+        <span id="modal-category-badge" class="text-xs font-bold text-meadow bg-meadow-light px-3 py-1 rounded-full">Категория</span>
+        <button type="button" onclick="closeProductModal()" class="w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 flex items-center justify-center text-stone-600 transition-colors cursor-pointer" aria-label="Закрыть">
+          ✕
+        </button>
+      </div>
+
+      <div id="product-modal-body" class="p-6 sm:p-8"></div>
+    </div>
+  </div>
+
+  <!-- ВЫДВИЖНАЯ КОРЗИНА И ОФОРМЛЕНИЕ ЗАКАЗА (DRAWER) -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="closeCart()" class="absolute inset-0 bg-stone-900/50 backdrop-blur-xs transition-opacity"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-lg bg-white shadow-2xl flex flex-col animate-fade-in">
+      <!-- Заголовок корзины -->
+      <div class="px-6 py-4 border-b border-stone-200/80 flex items-center justify-between bg-cream">
+        <div>
+          <h3 id="drawer-title" class="text-lg font-extrabold text-stone-900">Ваша корзина</h3>
+          <p id="drawer-subtitle" class="text-xs text-stone-500">Ферма «Алёнкин луг»</p>
+        </div>
+        <button type="button" onclick="closeCart()" class="w-9 h-9 rounded-full bg-white border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-600 transition-colors cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Контент корзины (меняется по этапам) -->
+      <div id="drawer-content" class="flex-1 overflow-y-auto p-6"></div>
+
+      <!-- Подвал корзины -->
+      <div id="drawer-footer" class="p-6 border-t border-stone-200/80 bg-cream"></div>
+    </div>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО ПЛАТЁЖНОГО ШЛЮЗА -->
+  <div id="payment-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-stone-200 animate-fade-in">
+      <div class="px-6 py-4 bg-stone-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+          <span class="text-sm font-bold">Защищённая оплата заказа</span>
+        </div>
+        <button type="button" onclick="closePaymentModal()" class="text-stone-400 hover:text-white text-sm cursor-pointer">✕</button>
+      </div>
+      <div id="payment-modal-body" class="p-6"></div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT ЛОГИКА МАГАЗИНА -->
+ <script>
+    // =========================================================================
+    // 1. НАСТРОЙКА ОТПРАВКИ ЗАКАЗОВ В GOOGLE ТАБЛИЦУ
+    // =========================================================================
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzJ5s8Slcmgq6ct4yuv_hp_NYWU-F5wXq2o2j5i1ko1Dw21Dg36yPDqC5opRCg-Xp_Mmg/exec";
+
+    // =========================================================================
+    // 2. КАТАЛОГ ТОВАРОВ (9 ПОЗИЦИЙ С КБЖУ, ВАРИАНТАМИ ВКУСА/ОБЪЁМА И ФОТО)
+    // =========================================================================
+    const PRODUCTS = [
+      {
+        id: 'milk',
+        category: 'dairy',
+        categoryLabel: 'Молочная продукция',
+        name: 'Молоко фермерское (козье, без запаха)',
+        weight: '1 л',
+        weightGrams: 1000,
+        price: 300,
+        image: 'images/milk.jpg',
+        shortDesc: 'Цельное молоко племенных зааненских коз. Нежный сливочный вкус.',
+        fullDesc: 'Свежее цельное молоко от наших племенных зааненских коз. Благодаря чистому содержанию, сбалансированному рациону и особенностям породы молоко имеет мягкий сладковато-сливочный вкус без специфического запаха. Подходит для детского и диетического питания.',
+        composition: 'Цельное козье молоко (100%).',
+        shelfLife: '72 часа с момента дойки',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        kbju: { kcal: 68, protein: 3.6, fat: 4.2, carbs: 4.5 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <rect x="68" y="22" width="64" height="16" rx="4" fill="#2E5A36"/>
+          <path d="M74 38h52l10 26v104a12 12 0 01-12 12H76a12 12 0 01-12-12V64l10-26z" fill="#FFFFFF" stroke="#E2E4E9" stroke-width="3"/>
+          <rect x="66" y="84" width="68" height="54" rx="6" fill="#F3ECE1"/>
+          <circle cx="100" cy="105" r="10" fill="#2E5A36"/>
+          <rect x="80" y="121" width="40" height="5" rx="2.5" fill="#2E5A36" opacity="0.7"/>
+        </svg>`
+      },
+      {
+        id: 'condensed-milk',
+        category: 'dairy',
+        categoryLabel: 'Молочная продукция',
+        name: 'Молоко сгущённое фермерское',
+        weight: '120 г',
+        weightGrams: 120,
+        price: 150,
+        image: 'images/condensed-milk.jpg',
+        shortDesc: 'Густая варёная на медленном огне сгущёнка на козьем молоке.',
+        fullDesc: 'Фирменный хит хозяйства «Алёнкин луг». Варим из свежего цельного козьего молока и сахара по классической рецептуре без загустителей, сухого молока и растительных жиров. Имеет насыщенный карамельно-сливочный вкус.',
+        composition: 'Цельное козье молоко, сахар.',
+        shelfLife: '30 суток',
+        storage: 'Хранить при температуре от +2 °C до +8 °C',
+        kbju: { kcal: 315, protein: 7.2, fat: 8.5, carbs: 52.0 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <rect x="56" y="48" width="88" height="14" rx="5" fill="#D8C8B4"/>
+          <rect x="60" y="62" width="80" height="104" rx="14" fill="#F7E7CE" stroke="#E5D4B7" stroke-width="3"/>
+          <rect x="62" y="92" width="76" height="44" fill="#2E5A36"/>
+          <rect x="78" y="108" width="44" height="6" rx="3" fill="#FFFFFF"/>
+          <rect x="86" y="119" width="28" height="4" rx="2" fill="#F3ECE1"/>
+        </svg>`
+      },
+      {
+        id: 'tvorog',
+        category: 'dairy',
+        categoryLabel: 'Молочная продукция',
+        name: 'Творог деревенский',
+        weight: '100 г',
+        weightGrams: 100,
+        price: 140,
+        image: 'images/tvorog.jpg',
+        shortDesc: 'Нежный рассыпчатый творог из фермерского молока без кислинки.',
+        fullDesc: 'Натуральный фермерский творог мягкой зернистой текстуры. Готовится путём бережного сквашивания цельного козьего молока на натуральной закваске. Не кислит и идеально подходит для завтраков и сырников.',
+        composition: 'Цельное козье молоко, закваска молочнокислых культур.',
+        shelfLife: '5 суток',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        kbju: { kcal: 156, protein: 16.5, fat: 9.0, carbs: 2.2 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <path d="M44 108c0-26 24-44 56-44s56 18 56 44H44z" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="3"/>
+          <circle cx="82" cy="92" r="9" fill="#F3ECE1"/>
+          <circle cx="106" cy="86" r="11" fill="#F3ECE1"/>
+          <circle cx="118" cy="98" r="8" fill="#F3ECE1"/>
+          <path d="M38 108h124l-12 42a14 14 0 01-13.5 10h-73A14 14 0 0150 150l-12-42z" fill="#2E5A36"/>
+        </svg>`
+      },
+      {
+        id: 'adygei',
+        category: 'cheese',
+        categoryLabel: 'Сыры',
+        name: 'Сыр Адыгейский',
+        weight: '300 г',
+        weightGrams: 300,
+        price: 450,
+        image: 'images/adygei.jpg',
+        shortDesc: 'Мягкий сливочный сыр с деликатной солёностью и нежной текстурой.',
+        fullDesc: 'Классический молодой сыр с чистым молочным вкусом и лёгкой текстурой. Отлично подходит для свежих салатов, утренних бутербродов и обжаривания на гриле до румяной корочки.',
+        composition: 'Пастеризованное козье молоко, молочная сыворотка, соль пищевая.',
+        shelfLife: '10 суток',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        kbju: { kcal: 240, protein: 18.2, fat: 17.5, carbs: 1.8 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <ellipse cx="100" cy="128" rx="62" ry="26" fill="#EFE8DA"/>
+          <path d="M38 86v42c0 14.4 27.8 26 62 26s62-11.6 62-26V86H38z" fill="#FAF4E8" stroke="#E3D7C1" stroke-width="3"/>
+          <ellipse cx="100" cy="86" rx="62" ry="26" fill="#FFFDF9" stroke="#E3D7C1" stroke-width="3"/>
+          <path d="M62 86h76M72 76h56M72 96h56" stroke="#E8DEC8" stroke-width="2" stroke-linecap="round"/>
+        </svg>`
+      },
+      {
+        id: 'semendyayka',
+        category: 'cheese',
+        categoryLabel: 'Сыры',
+        name: 'Сыр полутвёрдый «Семендяйка»',
+        weight: '250 г',
+        weightGrams: 250,
+        price: 625,
+        image: 'images/semendyayka.jpg',
+        shortDesc: 'Авторский выдержанный сыр с насыщенным сливочно-ореховым послевкусием.',
+        fullDesc: 'Гордость нашей сыроварни — ремесленный полутвёрдый сыр «Семендяйка». Обладает плотной эластичной структурой, благородным ароматом и тонкой ореховой ноткой, раскрывающейся при выдержке.',
+        composition: 'Пастеризованное козье молоко, мезофильная закваска, молокосвёртывающий фермент животного происхождения, соль.',
+        shelfLife: '30 суток',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        kbju: { kcal: 342, protein: 24.5, fat: 26.8, carbs: 0.5 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <path d="M40 126L114 54l46 38v46L86 154l-46-28z" fill="#F2C96B" stroke="#DDA942" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M40 126l46 28 74-62" stroke="#DDA942" stroke-width="3" stroke-linejoin="round"/>
+          <circle cx="96" cy="112" r="7" fill="#DDA942" opacity="0.55"/>
+          <circle cx="122" cy="100" r="5" fill="#DDA942" opacity="0.55"/>
+          <circle cx="112" cy="126" r="6" fill="#DDA942" opacity="0.55"/>
+        </svg>`
+      },
+      {
+        id: 'kosichka',
+        category: 'cheese',
+        categoryLabel: 'Сыры',
+        name: 'Сыр «Косичка»',
+        weight: '200 г',
+        weightGrams: 200,
+        price: 380,
+        image: 'images/kosichka.jpg',
+        shortDesc: 'Волокнистый рассольный сыр ручного плетения с умеренной солью.',
+        fullDesc: 'Традиционный вытяжной сыр паста филата, сплетённый вручную из тонких нежных нитей. Упругий, сочный и в меру солёный — прекрасная самостоятельная закуска и дополнение к сырной тарелке.',
+        composition: 'Пастеризованное козье молоко, закваска, сычужный фермент, рассол (вода, соль).',
+        shelfLife: '14 суток',
+        storage: 'Хранить при температуре от +2 °C до +6 °C',
+        kbju: { kcal: 295, protein: 22.0, fat: 22.5, carbs: 1.2 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <rect x="46" y="76" width="38" height="48" rx="19" transform="rotate(-18 46 76)" fill="#F8E7B9" stroke="#DFC37E" stroke-width="3"/>
+          <rect x="82" y="72" width="38" height="52" rx="19" transform="rotate(14 82 72)" fill="#FCEFD0" stroke="#DFC37E" stroke-width="3"/>
+          <rect x="116" y="76" width="38" height="48" rx="19" transform="rotate(-15 116 76)" fill="#F8E7B9" stroke="#DFC37E" stroke-width="3"/>
+        </svg>`
+      },
+      {
+        id: 'mousse',
+        category: 'desserts',
+        categoryLabel: 'Десерты',
+        name: 'Муссовые пирожные',
+        weight: '120 г',
+        weightGrams: 120,
+        price: 320,
+        image: 'images/mousse.jpg',
+        shortDesc: 'Воздушный сливочно-ягодный мусс на тонком домашнем бисквите.',
+        fullDesc: 'Авторский десерт ручной работы: невесомый мусс на фермерских сливках с натуральным ягодным конфи и тонкой основой из миндального бисквита. Без искусственных ароматизаторов и красителей.',
+        composition: 'Фермерские сливки, творожный сыр, ягодное пюре, яйцо куриное, сахар, миндальная мука, желатин.',
+        shelfLife: '48 часов',
+        storage: 'Хранить при температуре от +2 °C до +5 °C',
+        kbju: { kcal: 265, protein: 4.8, fat: 15.2, carbs: 27.0 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <rect x="52" y="128" width="96" height="18" rx="6" fill="#D9B38C"/>
+          <path d="M56 96c0-20 18-32 44-32s44 12 44 32v32H56V96z" fill="#F9D5D3" stroke="#EAB8B5" stroke-width="3"/>
+          <circle cx="100" cy="58" r="10" fill="#C83E4D"/>
+          <path d="M100 48c4-6 10-7 14-4" stroke="#2E5A36" stroke-width="3" stroke-linecap="round"/>
+        </svg>`
+      },
+      {
+        id: 'moti',
+        category: 'desserts',
+        categoryLabel: 'Десерты',
+        name: 'Моти',
+        weight: '80 г',
+        weightGrams: 80,
+        price: 220,
+        image: 'images/moti.jpg',
+        shortDesc: 'Нежное рисовое тесто с воздушным фермерским крем-чизом и ягодами.',
+        fullDesc: 'Популярный японский десерт в авторском исполнении нашей фермы: тончайшее эластичное рисовое тесто и холодный бархатный крем на основе домашнего творожного сыра с натуральной ягодной начинкой.',
+        composition: 'Клейкая рисовая мука, творожный сыр, фермерские сливки, ягодная начинка, сахарная пудра.',
+        shelfLife: '36 часов',
+        storage: 'Хранить при температуре от +2 °C до +5 °C',
+        kbju: { kcal: 215, protein: 3.9, fat: 7.4, carbs: 33.2 },
+        svg: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+          <ellipse cx="100" cy="144" rx="54" ry="12" fill="#E5E7EB"/>
+          <path d="M52 122c0-28 21-48 48-48s48 20 48 48c0 14-16 22-48 22s-48-8-48-22z" fill="#EBF2EC" stroke="#C5DEC9" stroke-width="3"/>
+          <circle cx="88" cy="106" r="5" fill="#2E5A36" opacity="0.25"/>
+          <circle cx="112" cy="112" r="4" fill="#2E5A36" opacity="0.25"/>
+        </svg>`
+      },
+      {
+        id: 'icecream',
+        category: 'desserts',
+        categoryLabel: 'Десерты',
+        shelfLife: '30 суток',
+        storage: 'Хранить при температуре не выше −18 °C',
+        defaultVariant: { flavor: 'creamy', size: 'cup' },
+        variants: {
+          flavors: {
+            creamy: {
+              buttonLabel: 'Сливочное',
+              name: 'Мороженое сливочное',
+              shortDesc: 'Нежный пломбир на цельном козьем молоке и фермерских сливках.',
+              fullDesc: 'Классическое домашнее мороженое с бархатным сливочно-ванильным вкусом. Готовится из цельного молока наших зааненских коз и натуральных сливок без растительных жиров и искусственных ароматизаторов.',
+              kbju: { kcal: 195, protein: 3.8, fat: 11.5, carbs: 19.2 }
+            },
+            choco: {
+              buttonLabel: 'Шоколадное',
+              name: 'Мороженое шоколадное',
+              shortDesc: 'Насыщенное шоколадное мороженое на козьем молоке с натуральным какао.',
+              fullDesc: 'Густое ремесленное мороженое с глубоким шоколадным вкусом. Варится на цельном козьем молоке и фермерских сливках с добавлением натурального какао и тёртого шоколада без заменителей какао-масла.',
+              kbju: { kcal: 212, protein: 4.3, fat: 12.0, carbs: 21.8 }
+            }
+          },
+          sizes: {
+            cup: {
+              buttonLabel: 'Стаканчик',
+              shortLabel: 'вафельный стаканчик',
+              weight: '90 г',
+              weightGrams: 90,
+              price: 200,
+              images: {
+                creamy: 'images/icecream-creamy-cup.jpg',
+                choco: 'images/icecream-choco-cup.jpg'
+              },
+              compositions: {
+                creamy: 'Цельное козье молоко, фермерские сливки, сахар, сухое обезжиренное молоко, натуральная ваниль; вафельный стаканчик (мука пшеничная в/с, вода питьевая, масло растительное, сахар, соль).',
+                choco: 'Цельное козье молоко, фермерские сливки, сахар, натуральный какао-порошок, тёмный шоколад (тёртое какао, масло какао, сахар); вафельный стаканчик (мука пшеничная в/с, вода питьевая, масло растительное, сахар, соль).'
+              },
+              svgs: {
+                creamy: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+                  <path d="M68 88h64l-8 72a10 10 0 01-10 9H86a10 10 0 01-10-9l-8-72z" fill="#E6BE8A" stroke="#CFA063" stroke-width="3"/>
+                  <path d="M72 108h56M74 128h52M76 148h48M90 88l-4 81M110 88l4 81" stroke="#CFA063" stroke-width="2" opacity="0.6"/>
+                  <path d="M62 88c0-22 17-38 38-38s38 16 38 38H62z" fill="#FFFDF7" stroke="#E5DEC9" stroke-width="3"/>
+                  <circle cx="100" cy="46" r="14" fill="#FFFDF7" stroke="#E5DEC9" stroke-width="3"/>
+                </svg>`,
+                choco: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+                  <path d="M68 88h64l-8 72a10 10 0 01-10 9H86a10 10 0 01-10-9l-8-72z" fill="#E6BE8A" stroke="#CFA063" stroke-width="3"/>
+                  <path d="M72 108h56M74 128h52M76 148h48M90 88l-4 81M110 88l4 81" stroke="#CFA063" stroke-width="2" opacity="0.6"/>
+                  <path d="M62 88c0-22 17-38 38-38s38 16 38 38H62z" fill="#6B442A" stroke="#52321D" stroke-width="3"/>
+                  <circle cx="100" cy="46" r="14" fill="#6B442A" stroke="#52321D" stroke-width="3"/>
+                </svg>`
+              }
+            },
+            box: {
+              buttonLabel: 'Контейнер 500 г',
+              shortLabel: 'контейнер 500 г',
+              weight: '500 г',
+              weightGrams: 500,
+              price: 600,
+              images: {
+                creamy: 'images/icecream-creamy-box.jpg',
+                choco: 'images/icecream-choco-box.jpg'
+              },
+              compositions: {
+                creamy: 'Цельное козье молоко, фермерские сливки, сахар, сухое обезжиренное молоко, натуральная ваниль.',
+                choco: 'Цельное козье молоко, фермерские сливки, сахар, натуральный какао-порошок, тёмный шоколад (тёртое какао, масло какао, сахар).'
+              },
+              svgs: {
+                creamy: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+                  <rect x="44" y="64" width="112" height="14" rx="6" fill="#2E5A36"/>
+                  <path d="M50 78h100l-10 74a12 12 0 01-12 10H72a12 12 0 01-12-10L50 78z" fill="#FFFDF7" stroke="#E2DFD5" stroke-width="3"/>
+                  <rect x="64" y="102" width="72" height="34" rx="8" fill="#F3ECE1"/>
+                  <rect x="80" y="114" width="40" height="5" rx="2.5" fill="#2E5A36"/>
+                  <rect x="86" y="124" width="28" height="4" rx="2" fill="#2E5A36" opacity="0.6"/>
+                </svg>`,
+                choco: `<svg viewBox="0 0 200 200" class="w-36 h-36 mx-auto" fill="none">
+                  <rect x="44" y="64" width="112" height="14" rx="6" fill="#2E5A36"/>
+                  <path d="M50 78h100l-10 74a12 12 0 01-12 10H72a12 12 0 01-12-10L50 78z" fill="#6B442A" stroke="#52321D" stroke-width="3"/>
+                  <rect x="64" y="102" width="72" height="34" rx="8" fill="#F3ECE1"/>
+                  <rect x="80" y="114" width="40" height="5" rx="2.5" fill="#2E5A36"/>
+                  <rect x="86" y="124" width="28" height="4" rx="2" fill="#2E5A36" opacity="0.6"/>
+                </svg>`
+              }
+            }
+          }
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 3. СОСТОЯНИЕ ПРИЛОЖЕНИЯ (КОРЗИНА В LOCALSTORAGE, ФИЛЬТРЫ, ОФОРМЛЕНИЕ)
+    // =========================================================================
+    const STORAGE_KEY = 'alenkin_lug_cart_v1';
+    const FREE_DELIVERY_THRESHOLD = 3000;
+    const PROMO_CODES = {
+      'LUG10': 0.10
+    };
+
+    let state = {
+      cart: loadCart(),
+      activeCategory: 'all',
+      selectedVariants: {
+        icecream: { flavor: 'creamy', size: 'cup' }
+      },
+      promoCode: '',
+      promoDiscount: 0,
+      drawerStep: 'cart', // 'cart' | 'checkout' | 'receipt'
+      deliveryType: 'courier', // 'courier' | 'pickup'
+      city: 'Истра',
+      paymentMethod: 'card', // 'card' | 'sbp' | 'cash'
+      formData: {
+        name: '',
+        phone: '',
+        email: '',
+        street: '',
+        house: '',
+        building: '',
+        apartment: '',
+        entrance: '',
+        floor: '',
+        intercom: '',
+        comment: '',
+        date: getTomorrowDate(),
+        timeSlot: '10:00–14:00'
+      },
+      lastOrder: null
+    };
+
+    let sbpTimerInterval = null;
+
+    function resolveProduct(product, variantOverride) {
+      if (!product) return null;
+      if (!product.variants) {
+        return { ...product, baseId: product.id };
+      }
+      const sel = variantOverride || state.selectedVariants[product.id] || product.defaultVariant;
+      const flavorKey = product.variants.flavors[sel.flavor] ? sel.flavor : product.defaultVariant.flavor;
+      const sizeKey = product.variants.sizes[sel.size] ? sel.size : product.defaultVariant.size;
+      const flavorObj = product.variants.flavors[flavorKey];
+      const sizeObj = product.variants.sizes[sizeKey];
+
+      return {
+        id: `${product.id}__${flavorKey}__${sizeKey}`,
+        baseId: product.id,
+        category: product.category,
+        categoryLabel: product.categoryLabel,
+        name: `${flavorObj.name} (${sizeObj.shortLabel})`,
+        displayTitle: flavorObj.name,
+        weight: sizeObj.weight,
+        weightGrams: sizeObj.weightGrams,
+        price: sizeObj.price,
+        image: sizeObj.images[flavorKey],
+        shortDesc: flavorObj.shortDesc,
+        fullDesc: flavorObj.fullDesc,
+        composition: sizeObj.compositions[flavorKey],
+        shelfLife: product.shelfLife,
+        storage: product.storage,
+        kbju: flavorObj.kbju,
+        svg: sizeObj.svgs[flavorKey],
+        selectedFlavor: flavorKey,
+        selectedSize: sizeKey
+      };
+    }
+
+    function getProductById(idOrCartId) {
+      const direct = PRODUCTS.find(p => p.id === idOrCartId);
+      if (direct) return resolveProduct(direct);
+
+      if (String(idOrCartId).includes('__')) {
+        const [baseId, flavor, size] = String(idOrCartId).split('__');
+        const base = PRODUCTS.find(p => p.id === baseId);
+        if (base) return resolveProduct(base, { flavor, size });
+      }
+      return null;
+    }
+
+    function selectVariant(baseId, key, value) {
+      if (!state.selectedVariants[baseId]) {
+        const base = PRODUCTS.find(p => p.id === baseId);
+        state.selectedVariants[baseId] = { ...(base ? base.defaultVariant : {}) };
+      }
+      state.selectedVariants[baseId][key] = value;
+      renderProducts();
+
+      const modal = document.getElementById('product-modal');
+      if (modal && !modal.classList.contains('hidden') && modal.dataset.baseId === baseId) {
+        openProductModal(baseId);
+      }
+    }
+
+    function loadCart() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveCart() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.cart));
+      } catch (e) {
+        // Игнорируем ошибку, если хранилище недоступно
+      }
+    }
+
+    function getTomorrowDate() {
+      const d = new Date();
+      d.setDate(d.getDate() + 1);
+      return d.toISOString().split('T')[0];
+    }
+
+    function formatPrice(num) {
+      return Math.round(num).toLocaleString('ru-RU') + ' ₽';
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // =========================================================================
+    // 4. ОТРИСОВКА КАТАЛОГА И ФИЛЬТРАЦИЯ
+    // =========================================================================
+    function renderProducts() {
+      const grid = document.getElementById('products-grid');
+      const filtered = state.activeCategory === 'all'
+        ? PRODUCTS
+        : PRODUCTS.filter(p => p.category === state.activeCategory);
+
+      grid.innerHTML = filtered.map(baseProduct => {
+        const product = resolveProduct(baseProduct);
+        const qty = state.cart[product.id] || 0;
+        const cardTitle = product.displayTitle || product.name;
+
+        const variantButtonsHtml = baseProduct.variants ? `
+          <div class="mt-3 space-y-1.5">
+            <div class="grid grid-cols-2 gap-1.5">
+              ${Object.entries(baseProduct.variants.flavors).map(([fKey, fVal]) => `
+                <button type="button" onclick="selectVariant('${baseProduct.id}', 'flavor', '${fKey}')" class="px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all cursor-pointer truncate ${product.selectedFlavor === fKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200/80 hover:border-meadow/50'}">
+                  ${fVal.buttonLabel}
+                </button>
+              `).join('')}
+            </div>
+            <div class="grid grid-cols-2 gap-1.5">
+              ${Object.entries(baseProduct.variants.sizes).map(([sKey, sVal]) => `
+                <button type="button" onclick="selectVariant('${baseProduct.id}', 'size', '${sKey}')" class="px-2 py-1.5 rounded-xl text-[11px] font-bold border transition-all cursor-pointer truncate ${product.selectedSize === sKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200/80 hover:border-meadow/50'}">
+                  ${sVal.buttonLabel}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        ` : '';
+
+        return `
+          <article class="bg-white rounded-2xl border border-stone-200/70 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col overflow-hidden group">
+            <!-- Фото на строго светло-сером фоне #F5F5F7 без декора -->
+            <div onclick="openProductModal('${baseProduct.id}')" class="relative h-56 bg-[#F5F5F7] flex items-center justify-center p-5 cursor-pointer overflow-hidden">
+              <span class="absolute top-3.5 left-3.5 z-10 text-[11px] font-bold bg-white/95 text-stone-700 px-2.5 py-1 rounded-xl shadow-xs">
+                ${product.categoryLabel}
+              </span>
+              <img src="${product.image}" alt="${cardTitle}" class="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="w-full h-full items-center justify-center transition-transform duration-300 group-hover:scale-105" style="display:none;">
+                ${product.svg}
+              </div>
+            </div>
+
+            <!-- Контент карточки -->
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 onclick="openProductModal('${baseProduct.id}')" class="text-base font-extrabold text-stone-900 group-hover:text-meadow transition-colors cursor-pointer leading-snug">
+                    ${cardTitle}
+                  </h3>
+                  <span class="text-xs font-semibold text-stone-400 shrink-0">${product.weight}</span>
+                </div>
+                <p class="text-xs text-stone-500 mt-1.5 leading-relaxed line-clamp-2">
+                  ${product.shortDesc}
+                </p>
+
+                ${variantButtonsHtml}
+
+                <!-- Компактный блок КБЖУ на 100 г -->
+                <div class="mt-3.5 pt-3 border-t border-stone-100">
+                  <div class="text-[10px] font-semibold text-stone-400 uppercase tracking-wider mb-1.5">На 100 г продукта:</div>
+                  <div class="grid grid-cols-4 gap-1.5 text-center">
+                    <div class="bg-cream rounded-xl py-1.5 px-1 border border-stone-200/50">
+                      <div class="text-xs font-extrabold text-stone-800">${product.kbju.kcal}</div>
+                      <div class="text-[10px] text-stone-400">ккал</div>
+                    </div>
+                    <div class="bg-cream rounded-xl py-1.5 px-1 border border-stone-200/50">
+                      <div class="text-xs font-extrabold text-stone-800">${product.kbju.protein} г</div>
+                      <div class="text-[10px] text-stone-400">белки</div>
+                    </div>
+                    <div class="bg-cream rounded-xl py-1.5 px-1 border border-stone-200/50">
+                      <div class="text-xs font-extrabold text-stone-800">${product.kbju.fat} г</div>
+                      <div class="text-[10px] text-stone-400">жиры</div>
+                    </div>
+                    <div class="bg-cream rounded-xl py-1.5 px-1 border border-stone-200/50">
+                      <div class="text-xs font-extrabold text-stone-800">${product.kbju.carbs} г</div>
+                      <div class="text-[10px] text-stone-400">углев.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Цена и кнопка действия -->
+              <div class="pt-2 flex items-center justify-between gap-3">
+                <div>
+                  <span class="text-lg font-extrabold text-stone-900">${formatPrice(product.price)}</span>
+                </div>
+
+                ${qty === 0 ? `
+                  <button type="button" onclick="addToCart('${product.id}')" class="bg-meadow hover:bg-meadow-dark text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all active:scale-95 cursor-pointer">
+                    В корзину
+                  </button>
+                ` : `
+                  <div class="flex items-center bg-meadow-light rounded-xl p-1 border border-meadow/20">
+                    <button type="button" onclick="updateQuantity('${product.id}', -1)" class="w-7 h-7 rounded-lg bg-white text-meadow font-extrabold hover:bg-meadow hover:text-white transition-colors flex items-center justify-center cursor-pointer">−</button>
+                    <span class="w-8 text-center text-xs font-extrabold text-stone-900">${qty}</span>
+                    <button type="button" onclick="updateQuantity('${product.id}', 1)" class="w-7 h-7 rounded-lg bg-white text-meadow font-extrabold hover:bg-meadow hover:text-white transition-colors flex items-center justify-center cursor-pointer">+</button>
+                  </div>
+                `}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('category-filters').addEventListener('click', (e) => {
+      const btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      state.activeCategory = btn.dataset.category;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-meadow', 'text-white');
+        b.classList.add('bg-white', 'text-stone-700', 'border', 'border-stone-200');
+      });
+      btn.classList.remove('bg-white', 'text-stone-700', 'border', 'border-stone-200');
+      btn.classList.add('bg-meadow', 'text-white');
+      renderProducts();
+    });
+
+    // =========================================================================
+    // 5. МОДАЛЬНОЕ ОКНО ТОВАРА
+    // =========================================================================
+    function openProductModal(productId) {
+      const baseProduct = PRODUCTS.find(p => p.id === productId);
+      if (!baseProduct) return;
+      const product = resolveProduct(baseProduct);
+
+      const qty = state.cart[product.id] || 0;
+      const factor = product.weightGrams / 100;
+      const packKcal = Math.round(product.kbju.kcal * factor);
+      const packProtein = (product.kbju.protein * factor).toFixed(1);
+      const packFat = (product.kbju.fat * factor).toFixed(1);
+      const packCarbs = (product.kbju.carbs * factor).toFixed(1);
+
+      const modalVariantHtml = baseProduct.variants ? `
+        <div class="space-y-2 pt-1">
+          <div class="grid grid-cols-2 gap-2">
+            ${Object.entries(baseProduct.variants.flavors).map(([fKey, fVal]) => `
+              <button type="button" onclick="selectVariant('${baseProduct.id}', 'flavor', '${fKey}')" class="px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${product.selectedFlavor === fKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200 hover:border-meadow/50'}">
+                ${fVal.buttonLabel}
+              </button>
+            `).join('')}
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            ${Object.entries(baseProduct.variants.sizes).map(([sKey, sVal]) => `
+              <button type="button" onclick="selectVariant('${baseProduct.id}', 'size', '${sKey}')" class="px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${product.selectedSize === sKey ? 'bg-meadow-light text-meadow border-meadow' : 'bg-cream text-stone-600 border-stone-200 hover:border-meadow/50'}">
+                ${sVal.buttonLabel}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      const modal = document.getElementById('product-modal');
+      modal.dataset.baseId = baseProduct.id;
+      document.getElementById('modal-category-badge').textContent = product.categoryLabel;
+      document.getElementById('product-modal-body').innerHTML = `
+        <div class="grid sm:grid-cols-12 gap-6 items-start">
+          <div class="sm:col-span-5 bg-[#F5F5F7] rounded-2xl p-6 flex items-center justify-center aspect-square">
+            <img src="${product.image}" alt="${product.name}" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="w-full h-full items-center justify-center" style="display:none;">
+              ${product.svg}
+            </div>
+          </div>
+
+          <div class="sm:col-span-7 space-y-4">
+            <div>
+              <div class="text-xs font-bold text-stone-400">${product.weight}</div>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-stone-900 mt-0.5">${product.displayTitle || product.name}</h3>
+            </div>
+
+            ${modalVariantHtml}
+
+            <p class="text-sm text-stone-600 leading-relaxed">${product.fullDesc}</p>
+
+            <div class="bg-cream rounded-2xl p-4 space-y-2 border border-stone-200/70 text-xs">
+              <div><span class="font-bold text-stone-800">Состав:</span> <span class="text-stone-600">${product.composition}</span></div>
+              <div><span class="font-bold text-stone-800">Срок годности:</span> <span class="text-stone-600">${product.shelfLife}</span></div>
+              <div><span class="font-bold text-stone-800">Условия хранения:</span> <span class="text-stone-600">${product.storage}</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Развёрнутая таблица КБЖУ -->
+        <div class="mt-6 pt-6 border-t border-stone-100">
+          <h4 class="text-sm font-extrabold text-stone-900 mb-3">Пищевая и энергетическая ценность (КБЖУ)</h4>
+          <div class="overflow-hidden rounded-2xl border border-stone-200/80">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-cream text-stone-600 font-bold">
+                <tr>
+                  <th class="py-2.5 px-4">Показатель</th>
+                  <th class="py-2.5 px-4">На 100 г</th>
+                  <th class="py-2.5 px-4">На упаковку (${product.weight})</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-stone-100 text-stone-800">
+                <tr>
+                  <td class="py-2.5 px-4 font-medium">Калорийность</td>
+                  <td class="py-2.5 px-4 font-bold">${product.kbju.kcal} ккал</td>
+                  <td class="py-2.5 px-4 font-bold text-meadow">${packKcal} ккал</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-4 font-medium">Белки</td>
+                  <td class="py-2.5 px-4">${product.kbju.protein} г</td>
+                  <td class="py-2.5 px-4">${packProtein} г</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-4 font-medium">Жиры</td>
+                  <td class="py-2.5 px-4">${product.kbju.fat} г</td>
+                  <td class="py-2.5 px-4">${packFat} г</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-4 font-medium">Углеводы</td>
+                  <td class="py-2.5 px-4">${product.kbju.carbs} г</td>
+                  <td class="py-2.5 px-4">${packCarbs} г</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-4 flex items-center justify-between gap-4">
+          <div>
+            <span class="text-xs text-stone-400 block">Стоимость</span>
+            <span class="text-2xl font-extrabold text-stone-900">${formatPrice(product.price)}</span>
+          </div>
+
+          <div id="modal-action-area">
+            ${qty === 0 ? `
+              <button type="button" onclick="addToCart('${product.id}'); openProductModal('${baseProduct.id}')" class="bg-meadow hover:bg-meadow-dark text-white font-bold text-sm px-6 py-3.5 rounded-2xl transition-all cursor-pointer">
+                Добавить в корзину
+              </button>
+            ` : `
+              <div class="flex items-center gap-3">
+                <div class="flex items-center bg-meadow-light rounded-2xl p-1.5 border border-meadow/20">
+                  <button type="button" onclick="updateQuantity('${product.id}', -1); openProductModal('${baseProduct.id}')" class="w-8 h-8 rounded-xl bg-white text-meadow font-extrabold hover:bg-meadow hover:text-white transition-colors cursor-pointer">−</button>
+                  <span class="w-10 text-center text-sm font-extrabold text-stone-900">${qty}</span>
+                  <button type="button" onclick="updateQuantity('${product.id}', 1); openProductModal('${baseProduct.id}')" class="w-8 h-8 rounded-xl bg-white text-meadow font-extrabold hover:bg-meadow hover:text-white transition-colors cursor-pointer">+</button>
+                </div>
+                <button type="button" onclick="closeProductModal(); openCart()" class="bg-meadow text-white text-sm font-bold px-5 py-3 rounded-2xl hover:bg-meadow-dark cursor-pointer">
+                  В корзину
+                </button>
+              </div>
+            `}
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('product-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('product-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'product-modal') closeProductModal();
+    });
+
+    // =========================================================================
+    // 6. УПРАВЛЕНИЕ КОРЗИНОЙ И РАСЧЁТ СУММ
+    // =========================================================================
+    function addToCart(productId) {
+      state.cart[productId] = (state.cart[productId] || 0) + 1;
+      saveCart();
+      updateHeaderCart();
+      renderProducts();
+    }
+
+    function updateQuantity(productId, delta) {
+      const next = (state.cart[productId] || 0) + delta;
+      if (next <= 0) {
+        delete state.cart[productId];
+      } else {
+        state.cart[productId] = next;
+      }
+      saveCart();
+      updateHeaderCart();
+      renderProducts();
+      if (!document.getElementById('cart-drawer').classList.contains('hidden')) {
+        renderDrawer();
+      }
+    }
+
+    function removeFromCart(productId) {
+      delete state.cart[productId];
+      saveCart();
+      updateHeaderCart();
+      renderProducts();
+      renderDrawer();
+    }
+
+    function getCartTotals() {
+      let count = 0;
+      let subtotal = 0;
+      const items = [];
+
+      for (const [id, qty] of Object.entries(state.cart)) {
+        const product = getProductById(id);
+        if (product && qty > 0) {
+          count += qty;
+          subtotal += product.price * qty;
+          items.push({ ...product, qty, lineTotal: product.price * qty });
+        }
+      }
+
+      const discount = Math.round(subtotal * state.promoDiscount);
+      const afterDiscount = Math.max(0, subtotal - discount);
+
+      let deliveryCost = 0;
+      if (state.deliveryType === 'courier' && afterDiscount > 0 && afterDiscount < FREE_DELIVERY_THRESHOLD) {
+        deliveryCost = state.city.trim().toLowerCase() === 'истра' ? 250 : 450;
+      }
+
+      const total = afterDiscount + deliveryCost;
+      const toFreeDelivery = Math.max(0, FREE_DELIVERY_THRESHOLD - afterDiscount);
+
+      return { count, subtotal, discount, afterDiscount, deliveryCost, total, toFreeDelivery, items };
+    }
+
+    function updateHeaderCart() {
+      const { count, total } = getCartTotals();
+      document.getElementById('header-cart-badge').textContent = count;
+      document.getElementById('header-cart-total').textContent = formatPrice(total);
+    }
+
+    function openCart() {
+      if (state.drawerStep === 'receipt' && getCartTotals().count > 0) {
+        state.drawerStep = 'cart';
+      }
+      document.getElementById('cart-drawer').classList.remove('hidden');
+      renderDrawer();
+    }
+
+    function closeCart() {
+      document.getElementById('cart-drawer').classList.add('hidden');
+    }
+
+    function applyPromoCode() {
+      const input = document.getElementById('promo-input');
+      if (!input) return;
+      const code = input.value.trim().toUpperCase();
+      if (PROMO_CODES[code]) {
+        state.promoCode = code;
+        state.promoDiscount = PROMO_CODES[code];
+      } else {
+        state.promoCode = '';
+        state.promoDiscount = 0;
+        input.classList.add('border-red-400', 'bg-red-50');
+        setTimeout(() => input.classList.remove('border-red-400', 'bg-red-50'), 1200);
+      }
+      renderDrawer();
+    }
+
+    // =========================================================================
+    // 7. ОТРИСОВКА ЭТАПОВ КОРЗИНЫ (1. КОРЗИНА -> 2. ОФОРМЛЕНИЕ -> 3. ЧЕК)
+    // =========================================================================
+    function renderDrawer() {
+      const totals = getCartTotals();
+      const titleEl = document.getElementById('drawer-title');
+      const subtitleEl = document.getElementById('drawer-subtitle');
+      const contentEl = document.getElementById('drawer-content');
+      const footerEl = document.getElementById('drawer-footer');
+
+      // ЭТАП 3: ФИНАЛЬНЫЙ ЧЕК
+      if (state.drawerStep === 'receipt' && state.lastOrder) {
+        const order = state.lastOrder;
+        titleEl.textContent = 'Заказ оформлен';
+        subtitleEl.textContent = `Номер заказа: ${order.orderNumber}`;
+        contentEl.innerHTML = `
+          <div class="text-center py-4 space-y-3">
+            <div class="w-16 h-16 rounded-full bg-meadow-light text-meadow flex items-center justify-center mx-auto text-3xl font-extrabold">
+              ✓
+            </div>
+            <h4 class="text-xl font-extrabold text-stone-900">Спасибо за заказ, ${escapeHtml(order.name)}!</h4>
+            <p class="text-xs text-stone-500 max-w-sm mx-auto leading-relaxed">
+              Мы уже получили вашу заявку и скоро свяжемся по телефону <strong>${escapeHtml(order.phone)}</strong> для подтверждения времени доставки.
+            </p>
+          </div>
+
+          <div class="bg-cream rounded-2xl p-5 border border-stone-200/80 space-y-3 text-xs mt-4">
+            <div class="flex justify-between">
+              <span class="text-stone-500">Номер заказа:</span>
+              <span class="font-extrabold text-stone-900">${order.orderNumber}</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-stone-500">Получение:</span>
+              <span class="font-bold text-stone-900 text-right">${order.deliveryTypeLabel}</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-stone-500 shrink-0">Адрес / интервал:</span>
+              <span class="font-medium text-stone-800 text-right">${escapeHtml(order.address)}</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-stone-500">Оплата:</span>
+              <span class="font-bold text-meadow text-right">${order.paymentLabel}</span>
+            </div>
+
+            <div class="pt-3 border-t border-stone-200/70 space-y-1.5">
+              <div class="font-bold text-stone-800 mb-1">Состав заказа:</div>
+              ${order.itemsList.map(i => `
+                <div class="flex justify-between text-stone-600">
+                  <span>${i.name} × ${i.qty}</span>
+                  <span class="font-semibold text-stone-900">${formatPrice(i.lineTotal)}</span>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="pt-3 border-t border-stone-200/70 flex justify-between items-center text-sm">
+              <span class="font-extrabold text-stone-900">Итого:</span>
+              <span class="text-lg font-extrabold text-meadow">${formatPrice(order.total)}</span>
+            </div>
+          </div>
+        `;
+        footerEl.innerHTML = `
+          <button type="button" onclick="resetAfterReceipt()" class="w-full bg-meadow hover:bg-meadow-dark text-white font-bold text-sm py-3.5 rounded-2xl transition-all cursor-pointer">
+            Вернуться в магазин
+          </button>
+        `;
+        return;
+      }
+
+      // ПУСТАЯ КОРЗИНА
+      if (totals.count === 0) {
+        state.drawerStep = 'cart';
+        titleEl.textContent = 'Ваша корзина';
+        subtitleEl.textContent = 'Пока здесь пусто';
+        contentEl.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12 space-y-4">
+            <div class="w-16 h-16 rounded-2xl bg-studio text-stone-400 flex items-center justify-center">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-base font-extrabold text-stone-900">В корзине пока нет товаров</h4>
+              <p class="text-xs text-stone-500 mt-1 max-w-xs">Добавьте свежее козье молоко, фирменную сгущёнку или ремесленный сыр из каталога.</p>
+            </div>
+            <button type="button" onclick="closeCart()" class="bg-meadow text-white text-xs font-bold px-5 py-3 rounded-xl hover:bg-meadow-dark transition-colors cursor-pointer">
+              Перейти к покупкам
+            </button>
+          </div>
+        `;
+        footerEl.innerHTML = '';
+        return;
+      }
+
+      // ЭТАП 1: СПИСОК ТОВАРОВ В КОРЗИНЕ
+      if (state.drawerStep === 'cart') {
+        titleEl.textContent = `Корзина (${totals.count})`;
+        subtitleEl.textContent = 'Проверьте состав заказа';
+        const progressPercent = Math.min(100, Math.round((totals.afterDiscount / FREE_DELIVERY_THRESHOLD) * 100));
+
+        contentEl.innerHTML = `
+          <!-- Прогресс-бар бесплатной доставки -->
+          <div class="bg-sand/70 rounded-2xl p-4 mb-5">
+            <div class="flex items-center justify-between text-xs font-bold text-stone-800 mb-2">
+              <span>${totals.toFreeDelivery === 0 ? '🎉 Вам доступна бесплатная доставка!' : `До бесплатной доставки: ${formatPrice(totals.toFreeDelivery)}`}</span>
+              <span>${progressPercent}%</span>
+            </div>
+            <div class="w-full h-2 bg-white rounded-full overflow-hidden">
+              <div class="h-full bg-meadow transition-all duration-300" style="width: ${progressPercent}%"></div>
+            </div>
+          </div>
+
+          <!-- Позиции -->
+          <div class="space-y-3">
+            ${totals.items.map(item => `
+              <div class="flex items-center gap-3.5 bg-white border border-stone-200/70 rounded-2xl p-3">
+                <div class="w-16 h-16 rounded-xl bg-[#F5F5F7] flex items-center justify-center p-2 shrink-0 overflow-hidden">
+                  <img src="${item.image}" alt="${item.name}" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                  <div class="w-full h-full items-center justify-center scale-75" style="display:none;">${item.svg}</div>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-extrabold text-stone-900 truncate">${item.name}</div>
+                  <div class="text-[11px] text-stone-400">${item.weight} • ${formatPrice(item.price)}</div>
+                  <div class="flex items-center gap-2 mt-2">
+                    <button type="button" onclick="updateQuantity('${item.id}', -1)" class="w-6 h-6 rounded-lg bg-studio hover:bg-stone-200 text-stone-800 font-bold text-xs cursor-pointer">−</button>
+                    <span class="text-xs font-extrabold w-5 text-center">${item.qty}</span>
+                    <button type="button" onclick="updateQuantity('${item.id}', 1)" class="w-6 h-6 rounded-lg bg-studio hover:bg-stone-200 text-stone-800 font-bold text-xs cursor-pointer">+</button>
+                  </div>
+                </div>
+                <div class="text-right space-y-2">
+                  <div class="text-xs font-extrabold text-stone-900">${formatPrice(item.lineTotal)}</div>
+                  <button type="button" onclick="removeFromCart('${item.id}')" class="text-[11px] text-stone-400 hover:text-red-500 transition-colors cursor-pointer">Удалить</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+
+          <!-- Промокод -->
+          <div class="mt-5 pt-5 border-t border-stone-100">
+            <label class="block text-xs font-bold text-stone-700 mb-1.5">Промокод (попробуйте <span class="text-meadow">LUG10</span>)</label>
+            <div class="flex gap-2">
+              <input id="promo-input" type="text" value="${escapeHtml(state.promoCode)}" placeholder="Введите промокод" class="flex-1 px-3.5 py-2.5 text-xs font-semibold uppercase rounded-xl border border-stone-200 focus:outline-none focus:border-meadow" />
+              <button type="button" onclick="applyPromoCode()" class="px-4 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs font-bold transition-colors cursor-pointer">
+                Применить
+              </button>
+            </div>
+            ${state.promoDiscount > 0 ? `<div class="text-[11px] font-bold text-meadow mt-1.5">✓ Применена скидка 10% по промокоду ${state.promoCode}</div>` : ''}
+          </div>
+        `;
+
+        footerEl.innerHTML = `
+          <div class="space-y-1.5 text-xs mb-4">
+            <div class="flex justify-between text-stone-500">
+              <span>Товары (${totals.count} шт.)</span>
+              <span>${formatPrice(totals.subtotal)}</span>
+            </div>
+            ${totals.discount > 0 ? `
+              <div class="flex justify-between text-meadow font-bold">
+                <span>Скидка (${state.promoCode})</span>
+                <span>−${formatPrice(totals.discount)}</span>
+              </div>
+            ` : ''}
+            <div class="flex justify-between text-sm font-extrabold text-stone-900 pt-1">
+              <span>Итого без доставки</span>
+              <span>${formatPrice(totals.afterDiscount)}</span>
+            </div>
+          </div>
+          <button type="button" onclick="goToCheckout()" class="w-full bg-meadow hover:bg-meadow-dark text-white font-bold text-sm py-3.5 rounded-2xl transition-all cursor-pointer">
+            Оформить заказ
+          </button>
+        `;
+        return;
+      }
+
+      // ЭТАП 2: ОФОРМЛЕНИЕ ЗАКАЗА, АДРЕС И ВЫБОР ОПЛАТЫ
+      if (state.drawerStep === 'checkout') {
+        titleEl.textContent = 'Оформление заказа';
+        subtitleEl.textContent = 'Укажите адрес доставки и способ оплаты';
+
+        contentEl.innerHTML = `
+          <div class="space-y-5 text-xs">
+            <button type="button" onclick="state.drawerStep='cart'; renderDrawer()" class="inline-flex items-center gap-1 text-xs font-bold text-meadow hover:underline cursor-pointer">
+              ← Вернуться в корзину
+            </button>
+
+            <!-- Способ получения -->
+            <div>
+              <label class="block font-extrabold text-stone-900 mb-2">Способ получения</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" onclick="setDeliveryType('courier')" class="p-3 rounded-xl border text-left transition-all cursor-pointer ${state.deliveryType === 'courier' ? 'border-meadow bg-meadow-light/60 text-stone-900 font-bold' : 'border-stone-200 bg-white text-stone-600'}">
+                  <div class="text-xs font-extrabold">Курьерская доставка</div>
+                  <div class="text-[11px] opacity-80 mt-0.5">${totals.deliveryCost === 0 ? 'Бесплатно' : formatPrice(totals.deliveryCost)}</div>
+                </button>
+                <button type="button" onclick="setDeliveryType('pickup')" class="p-3 rounded-xl border text-left transition-all cursor-pointer ${state.deliveryType === 'pickup' ? 'border-meadow bg-meadow-light/60 text-stone-900 font-bold' : 'border-stone-200 bg-white text-stone-600'}">
+                  <div class="text-xs font-extrabold">Самовывоз с фермы</div>
+                  <div class="text-[11px] opacity-80 mt-0.5">г.о. Истра, д. Загорье</div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Адрес доставки (если курьер) -->
+            ${state.deliveryType === 'courier' ? `
+              <div class="space-y-3 bg-cream p-4 rounded-2xl border border-stone-200/70">
+                <div class="font-extrabold text-stone-900">Адрес доставки</div>
+                <div>
+                  <label class="block text-[11px] font-semibold text-stone-500 mb-1">Город / населённый пункт *</label>
+                  <input id="f-city" type="text" value="${escapeHtml(state.city)}" oninput="updateCity(this.value)" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white font-semibold" />
+                  <div class="flex gap-1.5 mt-1.5">
+                    <button type="button" onclick="updateCity('Истра')" class="px-2 py-0.5 rounded-lg bg-white border border-stone-200 text-[11px] hover:border-meadow cursor-pointer">Истра</button>
+                    <button type="button" onclick="updateCity('Москва')" class="px-2 py-0.5 rounded-lg bg-white border border-stone-200 text-[11px] hover:border-meadow cursor-pointer">Москва</button>
+                    <button type="button" onclick="updateCity('Красногорск')" class="px-2 py-0.5 rounded-lg bg-white border border-stone-200 text-[11px] hover:border-meadow cursor-pointer">Красногорск</button>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2">
+                  <div class="col-span-2">
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Улица *</label>
+                    <input id="f-street" type="text" value="${escapeHtml(state.formData.street)}" oninput="state.formData.street=this.value" placeholder="Ленина" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Дом *</label>
+                    <input id="f-house" type="text" value="${escapeHtml(state.formData.house)}" oninput="state.formData.house=this.value" placeholder="12" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-4 gap-2">
+                  <div>
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Корп./стр.</label>
+                    <input type="text" value="${escapeHtml(state.formData.building)}" oninput="state.formData.building=this.value" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Кв./офис</label>
+                    <input type="text" value="${escapeHtml(state.formData.apartment)}" oninput="state.formData.apartment=this.value" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Подъезд</label>
+                    <input type="text" value="${escapeHtml(state.formData.entrance)}" oninput="state.formData.entrance=this.value" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Этаж</label>
+                    <input type="text" value="${escapeHtml(state.formData.floor)}" oninput="state.formData.floor=this.value" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                  <div>
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Домофон</label>
+                    <input type="text" value="${escapeHtml(state.formData.intercom)}" oninput="state.formData.intercom=this.value" placeholder="12К" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-semibold text-stone-500 mb-1">Комментарий курьеру</label>
+                    <input type="text" value="${escapeHtml(state.formData.comment)}" oninput="state.formData.comment=this.value" placeholder="Позвонить за 15 мин" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white" />
+                  </div>
+                </div>
+              </div>
+            ` : `
+              <div class="bg-sand/70 p-4 rounded-2xl text-xs text-stone-700">
+                <strong>Адрес самовывоза:</strong> Московская область, г.о. Истра, рядом с д. Загорье. Выдача заказов ежедневно до 18:00.
+              </div>
+            `}
+
+            <!-- Дата и интервал -->
+            <div class="grid grid-cols-2 gap-2.5">
+              <div>
+                <label class="block text-[11px] font-bold text-stone-700 mb-1">Дата получения</label>
+                <input type="date" value="${state.formData.date}" min="${getTomorrowDate()}" onchange="state.formData.date=this.value" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white font-semibold" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-stone-700 mb-1">Временной интервал</label>
+                <select onchange="state.formData.timeSlot=this.value" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white font-semibold">
+                  <option value="10:00–14:00" ${state.formData.timeSlot === '10:00–14:00' ? 'selected' : ''}>10:00–14:00</option>
+                  <option value="14:00–18:00" ${state.formData.timeSlot === '14:00–18:00' ? 'selected' : ''}>14:00–18:00</option>
+                  <option value="18:00–21:00" ${state.formData.timeSlot === '18:00–21:00' ? 'selected' : ''}>18:00–21:00</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Контактные данные -->
+            <div class="space-y-2.5">
+              <div class="font-extrabold text-stone-900">Контактные данные</div>
+              <div>
+                <label class="block text-[11px] font-semibold text-stone-500 mb-1">Ваше имя *</label>
+                <input id="f-name" type="text" value="${escapeHtml(state.formData.name)}" oninput="state.formData.name=this.value" placeholder="Елена" class="w-full px-3 py-2.5 rounded-xl border border-stone-200 bg-white" />
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <div>
+                  <label class="block text-[11px] font-semibold text-stone-500 mb-1">Телефон *</label>
+                  <input id="f-phone" type="tel" value="${escapeHtml(state.formData.phone)}" oninput="formatPhoneInput(this)" placeholder="+7 (999) 000-00-00" class="w-full px-3 py-2.5 rounded-xl border border-stone-200 bg-white" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-semibold text-stone-500 mb-1">E-mail для чека *</label>
+                  <input id="f-email" type="email" value="${escapeHtml(state.formData.email)}" oninput="state.formData.email=this.value" placeholder="mail@example.ru" class="w-full px-3 py-2.5 rounded-xl border border-stone-200 bg-white" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Способ оплаты -->
+            <div>
+              <label class="block font-extrabold text-stone-900 mb-2">Способ оплаты</label>
+              <div class="space-y-2">
+                <label class="flex items-center gap-3 p-3 rounded-xl border cursor-pointer ${state.paymentMethod === 'card' ? 'border-meadow bg-meadow-light/50' : 'border-stone-200'}">
+                  <input type="radio" name="pay" ${state.paymentMethod === 'card' ? 'checked' : ''} onchange="state.paymentMethod='card'; renderDrawer()" class="accent-meadow" />
+                  <span class="font-bold text-stone-900">Банковской картой онлайн</span>
+                </label>
+                <label class="flex items-center gap-3 p-3 rounded-xl border cursor-pointer ${state.paymentMethod === 'sbp' ? 'border-meadow bg-meadow-light/50' : 'border-stone-200'}">
+                  <input type="radio" name="pay" ${state.paymentMethod === 'sbp' ? 'checked' : ''} onchange="state.paymentMethod='sbp'; renderDrawer()" class="accent-meadow" />
+                  <span class="font-bold text-stone-900">СБП (по QR-коду)</span>
+                </label>
+                <label class="flex items-center gap-3 p-3 rounded-xl border cursor-pointer ${state.paymentMethod === 'cash' ? 'border-meadow bg-meadow-light/50' : 'border-stone-200'}">
+                  <input type="radio" name="pay" ${state.paymentMethod === 'cash' ? 'checked' : ''} onchange="state.paymentMethod='cash'; renderDrawer()" class="accent-meadow" />
+                  <span class="font-bold text-stone-900">При получении (картой или наличными)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        `;
+
+        const btnLabel = state.paymentMethod === 'cash'
+          ? `Подтвердить заказ на ${formatPrice(totals.total)}`
+          : `Перейти к оплате • ${formatPrice(totals.total)}`;
+
+        footerEl.innerHTML = `
+          <div class="flex justify-between text-xs text-stone-500 mb-1">
+            <span>Доставка</span>
+            <span>${totals.deliveryCost === 0 ? 'Бесплатно (0 ₽)' : formatPrice(totals.deliveryCost)}</span>
+          </div>
+          <div class="flex justify-between text-sm font-extrabold text-stone-900 mb-3">
+            <span>К оплате</span>
+            <span>${formatPrice(totals.total)}</span>
+          </div>
+          <button type="button" onclick="submitCheckout()" class="w-full bg-meadow hover:bg-meadow-dark text-white font-bold text-sm py-3.5 rounded-2xl transition-all cursor-pointer">
+            ${btnLabel}
+          </button>
+        `;
+      }
+    }
+
+    function goToCheckout() {
+      state.drawerStep = 'checkout';
+      renderDrawer();
+    }
+
+    function setDeliveryType(type) {
+      state.deliveryType = type;
+      renderDrawer();
+    }
+
+    function updateCity(val) {
+      state.city = val;
+      const input = document.getElementById('f-city');
+      if (input && input.value !== val) input.value = val;
+      const totals = getCartTotals();
+      const footerEl = document.getElementById('drawer-footer');
+      if (footerEl && state.drawerStep === 'checkout') {
+        const btnLabel = state.paymentMethod === 'cash'
+          ? `Подтвердить заказ на ${formatPrice(totals.total)}`
+          : `Перейти к оплате • ${formatPrice(totals.total)}`;
+        footerEl.innerHTML = `
+          <div class="flex justify-between text-xs text-stone-500 mb-1">
+            <span>Доставка</span>
+            <span>${totals.deliveryCost === 0 ? 'Бесплатно (0 ₽)' : formatPrice(totals.deliveryCost)}</span>
+          </div>
+          <div class="flex justify-between text-sm font-extrabold text-stone-900 mb-3">
+            <span>К оплате</span>
+            <span>${formatPrice(totals.total)}</span>
+          </div>
+          <button type="button" onclick="submitCheckout()" class="w-full bg-meadow hover:bg-meadow-dark text-white font-bold text-sm py-3.5 rounded-2xl transition-all cursor-pointer">
+            ${btnLabel}
+          </button>
+        `;
+      }
+    }
+
+    function formatPhoneInput(input) {
+      let digits = input.value.replace(/\D/g, '');
+      if (digits.startsWith('8')) digits = '7' + digits.slice(1);
+      if (digits && !digits.startsWith('7')) digits = '7' + digits;
+      digits = digits.slice(0, 11);
+
+      let formatted = '';
+      if (digits.length > 0) formatted = '+7';
+      if (digits.length > 1) formatted += ' (' + digits.slice(1, 4);
+      if (digits.length >= 4) formatted += ') ' + digits.slice(4, 7);
+      if (digits.length >= 7) formatted += '-' + digits.slice(7, 9);
+      if (digits.length >= 9) formatted += '-' + digits.slice(9, 11);
+
+      input.value = formatted;
+      state.formData.phone = formatted;
+    }
+
+    // =========================================================================
+    // 8. ВАЛИДАЦИЯ, ОПЛАТА И ОТПРАВКА В GOOGLE ТАБЛИЦУ
+    // =========================================================================
+    function validateCheckoutForm() {
+      let valid = true;
+      const markError = (id, condition) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (!condition) {
+          el.classList.add('border-red-500', 'bg-red-50');
+          valid = false;
+        } else {
+          el.classList.remove('border-red-500', 'bg-red-50');
+        }
+      };
+
+      markError('f-name', state.formData.name.trim().length >= 2);
+      markError('f-phone', state.formData.phone.replace(/\D/g, '').length === 11);
+      markError('f-email', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(state.formData.email.trim()));
+
+      if (state.deliveryType === 'courier') {
+        markError('f-city', state.city.trim().length >= 2);
+        markError('f-street', state.formData.street.trim().length >= 2);
+        markError('f-house', state.formData.house.trim().length >= 1);
+      }
+
+      return valid;
+    }
+
+    function submitCheckout() {
+      if (!validateCheckoutForm()) return;
+
+      if (state.paymentMethod === 'cash') {
+        finalizeOrder('Оплата при получении');
+      } else {
+        openPaymentGateway();
+      }
+    }
+
+    function openPaymentGateway() {
+      const totals = getCartTotals();
+      const bodyEl = document.getElementById('payment-modal-body');
+
+      if (state.paymentMethod === 'card') {
+        bodyEl.innerHTML = `
+          <div class="space-y-4">
+            <div class="flex items-center justify-between bg-cream p-3.5 rounded-2xl border border-stone-200/70">
+              <span class="text-xs font-semibold text-stone-500">Получатель: КФХ «Алёнкин луг»</span>
+              <span class="text-base font-extrabold text-stone-900">${formatPrice(totals.total)}</span>
+            </div>
+
+            <div class="space-y-3">
+              <div>
+                <label class="block text-[11px] font-bold text-stone-600 mb-1">Номер карты</label>
+                <input id="card-num" type="text" maxlength="19" placeholder="2200 7001 0000 0000" oninput="maskCardNumber(this)" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 font-mono text-sm" />
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-[11px] font-bold text-stone-600 mb-1">Срок действия</label>
+                  <input id="card-exp" type="text" maxlength="5" placeholder="08/29" oninput="maskCardExpiry(this)" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 font-mono text-sm" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold text-stone-600 mb-1">CVC / CVV</label>
+                  <input id="card-cvc" type="password" maxlength="3" placeholder="•••" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 font-mono text-sm" />
+                </div>
+              </div>
+            </div>
+
+            <button type="button" onclick="confirmOnlinePayment('Онлайн-оплата картой')" class="w-full bg-meadow hover:bg-meadow-dark text-white font-bold text-sm py-3.5 rounded-2xl transition-all cursor-pointer">
+              Оплатить ${formatPrice(totals.total)}
+            </button>
+          </div>
+        `;
+      } else {
+        bodyEl.innerHTML = `
+          <div class="text-center space-y-4">
+            <div class="text-xs font-bold text-stone-500">Отсканируйте QR-код в приложении вашего банка</div>
+            <div class="w-48 h-48 mx-auto bg-white p-3 rounded-2xl border-2 border-meadow flex items-center justify-center">
+              <svg viewBox="0 0 100 100" class="w-full h-full fill-stone-900">
+                <rect x="5" y="5" width="25" height="25" fill="none" stroke="#111" stroke-width="5"/>
+                <rect x="12" y="12" width="11" height="11"/>
+                <rect x="70" y="5" width="25" height="25" fill="none" stroke="#111" stroke-width="5"/>
+                <rect x="77" y="12" width="11" height="11"/>
+                <rect x="5" y="70" width="25" height="25" fill="none" stroke="#111" stroke-width="5"/>
+                <rect x="12" y="77" width="11" height="11"/>
+                <rect x="40" y="10" width="8" height="8"/><rect x="52" y="18" width="8" height="14"/>
+                <rect x="10" y="42" width="14" height="8"/><rect x="36" y="40" width="24" height="20" fill="#2E5A36"/>
+                <rect x="70" y="44" width="10" height="18"/><rect x="42" y="70" width="16" height="8"/>
+                <rect x="66" y="72" width="24" height="12"/><rect x="48" y="84" width="10" height="10"/>
+              </svg>
+            </div>
+            <div class="text-lg font-extrabold text-stone-900">Сумма: ${formatPrice(totals.total)}</div>
+            <div class="text-xs text-stone-500">Код действителен: <span id="sbp-timer" class="font-bold text-meadow">05:00</span></div>
+            <button type="button" onclick="confirmOnlinePayment('Оплачено по СБП')" class="w-full bg-meadow hover:bg-meadow-dark text-white font-bold text-sm py-3.5 rounded-2xl transition-all cursor-pointer">
+              Я оплатил • ${formatPrice(totals.total)}
+            </button>
+          </div>
+        `;
+        startSbpTimer();
+      }
+
+      const modal = document.getElementById('payment-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function maskCardNumber(input) {
+      const digits = input.value.replace(/\D/g, '').slice(0, 16);
+      input.value = digits.replace(/(\d{4})(?=\d)/g, '$1 ');
+    }
+
+    function maskCardExpiry(input) {
+      const digits = input.value.replace(/\D/g, '').slice(0, 4);
+      input.value = digits.length > 2 ? digits.slice(0, 2) + '/' + digits.slice(2) : digits;
+    }
+
+    function startSbpTimer() {
+      clearInterval(sbpTimerInterval);
+      let seconds = 300;
+      sbpTimerInterval = setInterval(() => {
+        seconds--;
+        const el = document.getElementById('sbp-timer');
+        if (!el || seconds <= 0) {
+          clearInterval(sbpTimerInterval);
+          return;
+        }
+        const m = String(Math.floor(seconds / 60)).padStart(2, '0');
+        const s = String(seconds % 60).padStart(2, '0');
+        el.textContent = `${m}:${s}`;
+      }, 1000);
+    }
+
+    function closePaymentModal() {
+      clearInterval(sbpTimerInterval);
+      const modal = document.getElementById('payment-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function confirmOnlinePayment(paymentLabel) {
+      if (state.paymentMethod === 'card') {
+        const num = document.getElementById('card-num').value.replace(/\D/g, '');
+        const exp = document.getElementById('card-exp').value.trim();
+        const cvc = document.getElementById('card-cvc').value.trim();
+        if (num.length < 16 || exp.length < 5 || cvc.length < 3) {
+          document.getElementById('card-num').classList.add('border-red-500');
+          return;
+        }
+      }
+      closePaymentModal();
+      finalizeOrder(paymentLabel);
+    }
+
+    function finalizeOrder(paymentLabel) {
+      const totals = getCartTotals();
+      const orderNumber = 'AL-' + Math.floor(100000 + Math.random() * 900000);
+
+      const fullAddress = state.deliveryType === 'pickup'
+        ? `Самовывоз: г.о. Истра, д. Загорье (${state.formData.date}, ${state.formData.timeSlot})`
+        : `${state.city}, ул. ${state.formData.street}, д. ${state.formData.house}` +
+          (state.formData.building ? `, корп. ${state.formData.building}` : '') +
+          (state.formData.apartment ? `, кв. ${state.formData.apartment}` : '') +
+          (state.formData.entrance ? `, подъезд ${state.formData.entrance}` : '') +
+          (state.formData.floor ? `, этаж ${state.formData.floor}` : '') +
+          (state.formData.intercom ? `, домофон ${state.formData.intercom}` : '') +
+          ` (${state.formData.date}, ${state.formData.timeSlot})` +
+          (state.formData.comment ? ` • Комментарий: ${state.formData.comment}` : '');
+
+      const itemsSummaryText = totals.items.map(i => `${i.name} (${i.weight}) × ${i.qty} = ${i.lineTotal} ₽`).join('; ');
+
+      state.lastOrder = {
+        orderNumber,
+        name: state.formData.name.trim(),
+        phone: state.formData.phone,
+        email: state.formData.email.trim(),
+        deliveryTypeLabel: state.deliveryType === 'pickup' ? 'Самовывоз с фермы' : 'Курьерская доставка',
+        address: fullAddress,
+        paymentLabel,
+        itemsList: totals.items,
+        total: totals.total
+      };
+
+      // Отправка заявки в Google Таблицу
+      if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.trim() !== '') {
+        fetch(GOOGLE_SCRIPT_URL.trim(), {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            orderNumber,
+            name: state.lastOrder.name,
+            phone: state.lastOrder.phone,
+            email: state.lastOrder.email,
+            deliveryType: state.lastOrder.deliveryTypeLabel,
+            address: fullAddress,
+            items: itemsSummaryText,
+            paymentMethod: paymentLabel,
+            total: totals.total
+          })
+        }).catch(err => console.error('Ошибка отправки заказа в Google Таблицу:', err));
+      }
+
+      // Очищаем корзину после оформления
+      state.cart = {};
+      state.promoCode = '';
+      state.promoDiscount = 0;
+      saveCart();
+      updateHeaderCart();
+      renderProducts();
+
+      state.drawerStep = 'receipt';
+      renderDrawer();
+    }
+
+    function resetAfterReceipt() {
+      state.drawerStep = 'cart';
+      closeCart();
+    }
+
+    // Инициализация при открытии страницы
+    renderProducts();
+    updateHeaderCart();
+  </script>
+</body>
+</html>
